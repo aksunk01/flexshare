@@ -1,0 +1,4951 @@
+{
+  "restaurant_count": 9,
+  "item_count": 319,
+  "currency": "USD",
+  "restaurants": [
+    {
+      "restaurant": {
+        "name": "Chick-fil-A - SAC",
+        "address": "2100 S Floyd St",
+        "currency": "USD"
+      },
+      "source": {
+        "type": "screen_recording",
+        "filename": "ScreenRecording_12-19-2026 17-29-39_1.mp4",
+        "date": "2026-12-19"
+      },
+      "categories": [
+        "Meals",
+        "Entrees",
+        "Coffee",
+        "Sides",
+        "Beverages",
+        "Treats",
+        "Salads"
+      ],
+      "item_count": 56,
+      "items": [
+        {
+          "id": "chick-fil-a-sac-meals-chick-fil-a-chicken",
+          "name": "Chick-fil-A® Chicken",
+          "categories": [
+            "Meals"
+          ],
+          "price": 9.59,
+          "price_cents": 959,
+          "calories": {
+            "min": 420,
+            "max": 1650
+          },
+          "description": "A boneless breast of chicken seasoned to perfection, hand-breaded, pressure cooked in 100% refined peanut oil and served on a…",
+          "description_truncated": true
+        },
+        {
+          "id": "chick-fil-a-sac-meals-chick-fil-a-deluxe",
+          "name": "Chick-fil-A® Deluxe",
+          "categories": [
+            "Meals"
+          ],
+          "price": 10.39,
+          "price_cents": 1039,
+          "calories": {
+            "min": 490,
+            "max": 1720
+          },
+          "description": "A boneless breast of chicken seasoned to perfection, hand-breaded, pressure cooked in 100% refined peanut oil and served on a…",
+          "description_truncated": true
+        },
+        {
+          "id": "chick-fil-a-sac-meals-spicy-chicken",
+          "name": "Spicy Chicken",
+          "categories": [
+            "Meals"
+          ],
+          "price": 9.99,
+          "price_cents": 999,
+          "calories": {
+            "min": 450,
+            "max": 1680
+          },
+          "description": "A boneless breast of chicken seasoned with a spicy blend of peppers, hand-breaded, pressure cooked in 100% refined peanut oi…",
+          "description_truncated": true
+        },
+        {
+          "id": "chick-fil-a-sac-meals-spicy-deluxe",
+          "name": "Spicy Deluxe",
+          "categories": [
+            "Meals"
+          ],
+          "price": 10.79,
+          "price_cents": 1079,
+          "calories": {
+            "min": 540,
+            "max": 1770
+          },
+          "description": "A boneless breast of chicken seasoned with a spicy blend of peppers, hand-breaded, pressure cooked in 100% refined peanut oi…",
+          "description_truncated": true
+        },
+        {
+          "id": "chick-fil-a-sac-meals-chick-fil-a-nuggets",
+          "name": "Chick-fil-A® Nuggets",
+          "categories": [
+            "Meals"
+          ],
+          "price": 9.65,
+          "price_cents": 965,
+          "calories": {
+            "min": 250,
+            "max": 1480
+          },
+          "description": "Bite-sized pieces of tender all breast meat chicken, seasoned to perfection, hand-breaded and pressure cooked in 100% refi…",
+          "description_truncated": true
+        },
+        {
+          "id": "chick-fil-a-sac-meals-grilled-nuggets",
+          "name": "Grilled Nuggets",
+          "categories": [
+            "Meals"
+          ],
+          "price": 10.39,
+          "price_cents": 1039,
+          "calories": {
+            "min": 130,
+            "max": 1360
+          },
+          "description": "Bite-sized pieces of freshly marinated boneless breast of chicken, grilled for a tender and juicy backyard-smoky taste. Av…",
+          "description_truncated": true
+        },
+        {
+          "id": "chick-fil-a-sac-meals-grilled-chicken",
+          "name": "Grilled Chicken",
+          "categories": [
+            "Meals"
+          ],
+          "price": 10.99,
+          "price_cents": 1099,
+          "calories": {
+            "min": 390,
+            "max": 1620
+          },
+          "description": "A lemon-herb marinated boneless breast of chicken, grilled for a tender and juicy backyard-smoky taste, served on a toaste…",
+          "description_truncated": true
+        },
+        {
+          "id": "chick-fil-a-sac-meals-grilled-chicken-club",
+          "name": "Grilled Chicken Club",
+          "categories": [
+            "Meals"
+          ],
+          "price": 12.89,
+          "price_cents": 1289,
+          "calories": {
+            "min": 520,
+            "max": 1750
+          },
+          "description": "A lemon-herb marinated boneless breast of chicken, grilled for a tender and juicy backyard-smoky taste, served o…",
+          "description_truncated": true
+        },
+        {
+          "id": "chick-fil-a-sac-meals-grilled-chicken-cool-wrap",
+          "name": "Grilled Chicken Cool Wrap®",
+          "categories": [
+            "Meals"
+          ],
+          "price": 12.75,
+          "price_cents": 1275,
+          "calories": {
+            "min": 660,
+            "max": 1890
+          },
+          "description": "Sliced grilled chicken breast nestled in a fresh mix of green leaf lettuce with a blend of shredded Monterey Jack and cheddar c…",
+          "description_truncated": true
+        },
+        {
+          "id": "chick-fil-a-sac-meals-southwest-veggie-wrap",
+          "name": "Southwest Veggie Wrap",
+          "categories": [
+            "Meals"
+          ],
+          "price": 12.25,
+          "price_cents": 1225,
+          "calories": null,
+          "description": "Roasted corn, black beans, poblano and red bell peppers, and tomatoes nestled in a fresh mix of green leaf lettuce with a blend…",
+          "description_truncated": true
+        },
+        {
+          "id": "chick-fil-a-sac-meals-grilled-spicy-sandwich",
+          "name": "Grilled Spicy Sandwich",
+          "categories": [
+            "Meals"
+          ],
+          "price": 11.39,
+          "price_cents": 1139,
+          "calories": null,
+          "description": "A boneless breast of chicken marinated with a blend of peppers and grilled for a tender and spicy taste, served on a toaste…",
+          "description_truncated": true
+        },
+        {
+          "id": "chick-fil-a-sac-entrees-chick-fil-a-chicken-sandwich",
+          "name": "Chick-fil-A® Chicken Sandwich",
+          "categories": [
+            "Entrees"
+          ],
+          "price": 5.39,
+          "price_cents": 539,
+          "calories": {
+            "min": 420,
+            "max": 420
+          },
+          "description": "A boneless breast of chicken seasoned to perfection, hand-breaded, pressure cooked in 100% refined peanut oil and served on a…",
+          "description_truncated": true
+        },
+        {
+          "id": "chick-fil-a-sac-entrees-chick-fil-a-deluxe-sandwich",
+          "name": "Chick-fil-A® Deluxe Sandwich",
+          "categories": [
+            "Entrees"
+          ],
+          "price": 6.19,
+          "price_cents": 619,
+          "calories": {
+            "min": 490,
+            "max": 490
+          },
+          "description": "A boneless breast of chicken seasoned to perfection, hand-breaded, pressure cooked in 100% refined peanut oil and served on a…",
+          "description_truncated": true
+        },
+        {
+          "id": "chick-fil-a-sac-entrees-spicy-chicken-sandwich",
+          "name": "Spicy Chicken Sandwich",
+          "categories": [
+            "Entrees"
+          ],
+          "price": 5.79,
+          "price_cents": 579,
+          "calories": {
+            "min": 450,
+            "max": 450
+          },
+          "description": "A boneless breast of chicken seasoned with a spicy blend of peppers, hand-breaded, pressure cooked in 100% refined peanut oi…",
+          "description_truncated": true
+        },
+        {
+          "id": "chick-fil-a-sac-entrees-spicy-deluxe-sandwich",
+          "name": "Spicy Deluxe Sandwich",
+          "categories": [
+            "Entrees"
+          ],
+          "price": 6.59,
+          "price_cents": 659,
+          "calories": {
+            "min": 540,
+            "max": 540
+          },
+          "description": "A boneless breast of chicken seasoned with a spicy blend of peppers, hand-breaded, pressure cooked in 100% refined peanut oi…",
+          "description_truncated": true
+        },
+        {
+          "id": "chick-fil-a-sac-entrees-chick-fil-a-nuggets",
+          "name": "Chick-fil-A® Nuggets",
+          "categories": [
+            "Entrees"
+          ],
+          "price": 5.45,
+          "price_cents": 545,
+          "calories": {
+            "min": 250,
+            "max": 380
+          },
+          "description": "Bite-sized pieces of tender all breast meat chicken, seasoned to perfection, hand-breaded and pressure cooked in 100% refi…",
+          "description_truncated": true
+        },
+        {
+          "id": "chick-fil-a-sac-entrees-grilled-nuggets",
+          "name": "Grilled Nuggets",
+          "categories": [
+            "Entrees"
+          ],
+          "price": 6.25,
+          "price_cents": 625,
+          "calories": {
+            "min": 130,
+            "max": 200
+          },
+          "description": "Bite-sized pieces of freshly marinated boneless breast of chicken, grilled for a tender and juicy backyard-smoky taste. Av…",
+          "description_truncated": true
+        },
+        {
+          "id": "chick-fil-a-sac-entrees-grilled-chicken-sandwich",
+          "name": "Grilled Chicken Sandwich",
+          "categories": [
+            "Entrees"
+          ],
+          "price": 6.85,
+          "price_cents": 685,
+          "calories": {
+            "min": 390,
+            "max": 390
+          },
+          "description": "A lemon-herb marinated boneless breast of chicken, grilled for a tender and juicy backyard-smoky taste, served on a toaste…",
+          "description_truncated": true
+        },
+        {
+          "id": "chick-fil-a-sac-entrees-grilled-chicken-club",
+          "name": "Grilled Chicken Club",
+          "categories": [
+            "Entrees"
+          ],
+          "price": 8.75,
+          "price_cents": 875,
+          "calories": {
+            "min": 520,
+            "max": 520
+          },
+          "description": "A lemon-herb marinated boneless breast of chicken, grilled for a tender and juicy backyard-smoky taste, served o…",
+          "description_truncated": true
+        },
+        {
+          "id": "chick-fil-a-sac-entrees-grilled-chicken-cool-wrap",
+          "name": "Grilled Chicken Cool Wrap®",
+          "categories": [
+            "Entrees"
+          ],
+          "price": 8.55,
+          "price_cents": 855,
+          "calories": {
+            "min": 660,
+            "max": 660
+          },
+          "description": "Sliced grilled chicken breast nestled in a fresh mix of green leaf lettuce with a blend of shredded Monterey Jack and cheddar c…",
+          "description_truncated": true
+        },
+        {
+          "id": "chick-fil-a-sac-entrees-southwest-veggie-wrap",
+          "name": "Southwest Veggie Wrap",
+          "categories": [
+            "Entrees"
+          ],
+          "price": 8.05,
+          "price_cents": 805,
+          "calories": null,
+          "description": "Roasted corn, black beans, poblano and red bell peppers, and tomatoes nestled in a fresh mix of green leaf lettuce with a blend…",
+          "description_truncated": true
+        },
+        {
+          "id": "chick-fil-a-sac-entrees-grilled-spicy-sandwich",
+          "name": "Grilled Spicy Sandwich",
+          "categories": [
+            "Entrees"
+          ],
+          "price": 7.25,
+          "price_cents": 725,
+          "calories": null,
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "chick-fil-a-sac-coffee-cream-cold-brew",
+          "name": "Cream Cold Brew",
+          "categories": [
+            "Coffee"
+          ],
+          "price": 4.79,
+          "price_cents": 479,
+          "calories": {
+            "min": 370,
+            "max": 520
+          },
+          "description": "Handcrafted daily, made with a custom blend of our cold-brewed coffee mixed with our sweet cream blend and served over ic…",
+          "description_truncated": true
+        },
+        {
+          "id": "chick-fil-a-sac-coffee-iced-coffee",
+          "name": "Iced Coffee",
+          "categories": [
+            "Coffee"
+          ],
+          "price": 4.19,
+          "price_cents": 419,
+          "calories": {
+            "min": 110,
+            "max": 260
+          },
+          "description": "Handcrafted daily, made with a custom blend of cold-brewed coffee and 2% milk, sweetened with pure cane sugar and serv…",
+          "description_truncated": true
+        },
+        {
+          "id": "chick-fil-a-sac-coffee-frosted-coffee",
+          "name": "Frosted Coffee",
+          "categories": [
+            "Coffee",
+            "Treats"
+          ],
+          "price": 4.79,
+          "price_cents": 479,
+          "calories": {
+            "min": 260,
+            "max": 370
+          },
+          "description": "A hand-spun treat that combines a custom blend of cold-brewed coffee with our signature Icedream® dessert.",
+          "description_truncated": false
+        },
+        {
+          "id": "chick-fil-a-sac-coffee-peppermint-cream-cold-brew",
+          "name": "Peppermint Cream Cold Brew",
+          "categories": [
+            "Coffee"
+          ],
+          "price": 4.99,
+          "price_cents": 499,
+          "calories": null,
+          "description": "Handcrafted with a custom blend of cold-brewed coffee mixed with our sweet cream blend, peppermint syrup and served over i…",
+          "description_truncated": true
+        },
+        {
+          "id": "chick-fil-a-sac-coffee-peppermint-iced-coffee",
+          "name": "Peppermint Iced Coffee",
+          "categories": [
+            "Coffee"
+          ],
+          "price": 4.39,
+          "price_cents": 439,
+          "calories": null,
+          "description": "Handcrafted with a custom blend of cold-brewed coffee and 2% milk, sweetened with peppermint syrup and served over ice",
+          "description_truncated": false
+        },
+        {
+          "id": "chick-fil-a-sac-sides-waffle-potato-fries",
+          "name": "Waffle Potato Fries",
+          "categories": [
+            "Sides"
+          ],
+          "price": 2.69,
+          "price_cents": 269,
+          "calories": {
+            "min": 420,
+            "max": 600
+          },
+          "description": "Waffle-cut potatoes cooked in canola oil until crispy outside and tender inside. Lightly sprinkled with sea salt.",
+          "description_truncated": false
+        },
+        {
+          "id": "chick-fil-a-sac-sides-waffle-potato-chips",
+          "name": "Waffle Potato Chips",
+          "categories": [
+            "Sides"
+          ],
+          "price": 2.19,
+          "price_cents": 219,
+          "calories": {
+            "min": 220,
+            "max": 220
+          },
+          "description": "Kettle-cooked waffle-cut potato chips lightly sprinkled with sea salt.",
+          "description_truncated": false
+        },
+        {
+          "id": "chick-fil-a-sac-sides-mac-and-cheese",
+          "name": "Mac and Cheese",
+          "categories": [
+            "Sides"
+          ],
+          "price": 4.35,
+          "price_cents": 435,
+          "calories": null,
+          "description": "A classic macaroni and cheese recipe featuring a special blend of cheeses including Parmesan, Cheddar, and Roman…",
+          "description_truncated": true
+        },
+        {
+          "id": "chick-fil-a-sac-sides-side-salad",
+          "name": "Side Salad",
+          "categories": [
+            "Sides"
+          ],
+          "price": 4.39,
+          "price_cents": 439,
+          "calories": {
+            "min": 160,
+            "max": 160
+          },
+          "description": "A fresh bed of mixed greens topped with a blend of shredded Monterey Jack and cheddar cheeses and grape tomatoes. Ma…",
+          "description_truncated": true
+        },
+        {
+          "id": "chick-fil-a-sac-sides-greek-yogurt-parfait",
+          "name": "Greek Yogurt Parfait",
+          "categories": [
+            "Sides"
+          ],
+          "price": 4.99,
+          "price_cents": 499,
+          "calories": {
+            "min": 280,
+            "max": 280
+          },
+          "description": "Creamy, organic vanilla bean Greek yogurt with fresh berries and choice of toppings.",
+          "description_truncated": false
+        },
+        {
+          "id": "chick-fil-a-sac-sides-fruit-cup",
+          "name": "Fruit Cup",
+          "categories": [
+            "Sides"
+          ],
+          "price": 4.35,
+          "price_cents": 435,
+          "calories": {
+            "min": 60,
+            "max": 60
+          },
+          "description": "A nutritious fruit mix made with chopped pieces of red and green apples, mandarin orange segments, fresh strawberry slices,…",
+          "description_truncated": true
+        },
+        {
+          "id": "chick-fil-a-sac-beverages-fountain-drink",
+          "name": "Fountain Drink",
+          "categories": [
+            "Beverages"
+          ],
+          "price": 2.45,
+          "price_cents": 245,
+          "calories": null,
+          "description": "Pepsi Products",
+          "description_truncated": false
+        },
+        {
+          "id": "chick-fil-a-sac-beverages-chick-fil-a-lemonade",
+          "name": "Chick-fil-A Lemonade",
+          "categories": [
+            "Beverages"
+          ],
+          "price": 2.85,
+          "price_cents": 285,
+          "calories": {
+            "min": 220,
+            "max": 300
+          },
+          "description": "Classic lemonade using 3 simple ingredients: real lemon juice not from concentrate, cane sugar and water.",
+          "description_truncated": false
+        },
+        {
+          "id": "chick-fil-a-sac-beverages-chick-fil-a-diet-lemonade",
+          "name": "Chick-fil-A Diet Lemonade",
+          "categories": [
+            "Beverages"
+          ],
+          "price": 2.85,
+          "price_cents": 285,
+          "calories": {
+            "min": 50,
+            "max": 80
+          },
+          "description": "Classic lemonade using 3 simple ingredients: real lemon juice not from concentrate, Splenda Zero Calorie Sweete…",
+          "description_truncated": true
+        },
+        {
+          "id": "chick-fil-a-sac-beverages-freshly-brewed-sweet-iced-tea",
+          "name": "Freshly-Brewed Sweet Iced Tea",
+          "categories": [
+            "Beverages"
+          ],
+          "price": 2.45,
+          "price_cents": 245,
+          "calories": {
+            "min": 120,
+            "max": 170
+          },
+          "description": "Freshly-brewed each day from a blend of tea leaves. Sweetened with real cane sugar.",
+          "description_truncated": false
+        },
+        {
+          "id": "chick-fil-a-sac-beverages-freshly-brewed-unsweetened-iced-tea",
+          "name": "Freshly-Brewed Unsweetened Iced Tea",
+          "categories": [
+            "Beverages"
+          ],
+          "price": 2.45,
+          "price_cents": 245,
+          "calories": {
+            "min": 0,
+            "max": 0
+          },
+          "description": "Freshly-brewed each day from a blend of tea leaves.",
+          "description_truncated": false
+        },
+        {
+          "id": "chick-fil-a-sac-beverages-freshly-brewed-half-cut-sweet-tea",
+          "name": "Freshly-Brewed Half Cut Sweet Tea",
+          "categories": [
+            "Beverages"
+          ],
+          "price": 2.45,
+          "price_cents": 245,
+          "calories": null,
+          "description": "1/2 Sweet Tea, 1/2 Unsweet Tea",
+          "description_truncated": false
+        },
+        {
+          "id": "chick-fil-a-sac-beverages-sunjoy",
+          "name": "Sunjoy",
+          "categories": [
+            "Beverages"
+          ],
+          "price": 2.85,
+          "price_cents": 285,
+          "calories": null,
+          "description": "Half Lemonade mixed with Half Sweet Tea",
+          "description_truncated": false
+        },
+        {
+          "id": "chick-fil-a-sac-beverages-simply-orange-juice",
+          "name": "Simply Orange Juice",
+          "categories": [
+            "Beverages"
+          ],
+          "price": 3.19,
+          "price_cents": 319,
+          "calories": {
+            "min": 160,
+            "max": 160
+          },
+          "description": "100% pure-squeezed, pasteurized orange juice.",
+          "description_truncated": false
+        },
+        {
+          "id": "chick-fil-a-sac-beverages-water",
+          "name": "Water",
+          "categories": [
+            "Beverages"
+          ],
+          "price": 0.0,
+          "price_cents": 0,
+          "calories": {
+            "min": 0,
+            "max": 0
+          },
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "chick-fil-a-sac-treats-peppermint-chip-frosted-coffee",
+          "name": "Peppermint Chip Frosted Coffee",
+          "categories": [
+            "Treats"
+          ],
+          "price": 4.75,
+          "price_cents": 475,
+          "calories": null,
+          "description": "A hand-spun treat that combines a custom blend of cold-brewed coffee, peppermint syrup, and our signature Icedream® desse…",
+          "description_truncated": true
+        },
+        {
+          "id": "chick-fil-a-sac-treats-peppermint-chip-milkshake",
+          "name": "Peppermint Chip Milkshake",
+          "categories": [
+            "Treats"
+          ],
+          "price": 4.95,
+          "price_cents": 495,
+          "calories": null,
+          "description": "Hand-spun the old-fashioned way, this festive peppermint flavored milkshake is made with Chick-fil-A® Icedream® and feat…",
+          "description_truncated": true
+        },
+        {
+          "id": "chick-fil-a-sac-treats-cookies-cream-milkshake",
+          "name": "Cookies & Cream Milkshake",
+          "categories": [
+            "Treats"
+          ],
+          "price": 4.99,
+          "price_cents": 499,
+          "calories": {
+            "min": 630,
+            "max": 810
+          },
+          "description": "Our creamy milkshakes are hand-spun the old-fashioned way each time and feature delicious Chick-fil-A Icedream topped off w…",
+          "description_truncated": true
+        },
+        {
+          "id": "chick-fil-a-sac-treats-chocolate-milkshake",
+          "name": "Chocolate Milkshake",
+          "categories": [
+            "Treats"
+          ],
+          "price": 4.99,
+          "price_cents": 499,
+          "calories": {
+            "min": 610,
+            "max": 770
+          },
+          "description": "Our creamy milkshakes are hand-spun the old-fashioned way each time and feature delicious Chick-fil-A Icedream topped off w…",
+          "description_truncated": true
+        },
+        {
+          "id": "chick-fil-a-sac-treats-vanilla-milkshake",
+          "name": "Vanilla Milkshake",
+          "categories": [
+            "Treats"
+          ],
+          "price": 4.99,
+          "price_cents": 499,
+          "calories": {
+            "min": 550,
+            "max": 670
+          },
+          "description": "Our creamy milkshakes are hand-spun the old-fashioned way each time and feature delicious Chick-fil-A Icedream topped off w…",
+          "description_truncated": true
+        },
+        {
+          "id": "chick-fil-a-sac-treats-strawberry-milkshake",
+          "name": "Strawberry Milkshake",
+          "categories": [
+            "Treats"
+          ],
+          "price": 4.99,
+          "price_cents": 499,
+          "calories": {
+            "min": 640,
+            "max": 820
+          },
+          "description": "Our creamy milkshakes are hand-spun the old-fashioned way each time and feature delicious Chick-fil-A Icedream topped off w…",
+          "description_truncated": true
+        },
+        {
+          "id": "chick-fil-a-sac-treats-frosted-lemonade",
+          "name": "Frosted Lemonade",
+          "categories": [
+            "Treats"
+          ],
+          "price": 4.79,
+          "price_cents": 479,
+          "calories": {
+            "min": 330,
+            "max": 410
+          },
+          "description": "This refreshing treat is a hand-spun combination of Chick-fil-A lemonade and our signature Icedream dessert.",
+          "description_truncated": false
+        },
+        {
+          "id": "chick-fil-a-sac-treats-diet-frosted-lemonade",
+          "name": "Diet Frosted Lemonade",
+          "categories": [
+            "Treats"
+          ],
+          "price": 4.79,
+          "price_cents": 479,
+          "calories": {
+            "min": 250,
+            "max": 310
+          },
+          "description": "This refreshing treat is a hand-spun combination of Chick-fil-A diet lemonade and our signature Icedream dessert.",
+          "description_truncated": false
+        },
+        {
+          "id": "chick-fil-a-sac-treats-icedream-cup",
+          "name": "Icedream Cup",
+          "categories": [
+            "Treats"
+          ],
+          "price": 1.89,
+          "price_cents": 189,
+          "calories": null,
+          "description": "A delicious frozen dairy treat with an old-fashioned vanilla taste.",
+          "description_truncated": false
+        },
+        {
+          "id": "chick-fil-a-sac-treats-chocolate-chunk-cookie",
+          "name": "Chocolate Chunk Cookie",
+          "categories": [
+            "Treats"
+          ],
+          "price": 1.79,
+          "price_cents": 179,
+          "calories": {
+            "min": 350,
+            "max": 2100
+          },
+          "description": "Cookies have both semi-sweet dark and milk chocolate chunks, along with wholesome oats.",
+          "description_truncated": false
+        },
+        {
+          "id": "chick-fil-a-sac-treats-chocolate-fudge-brownie",
+          "name": "Chocolate Fudge Brownie",
+          "categories": [
+            "Treats"
+          ],
+          "price": 2.29,
+          "price_cents": 229,
+          "calories": {
+            "min": 380,
+            "max": 380
+          },
+          "description": "A decadent dessert treat with rich semi-sweet chocolate melted into the batter and fudgy chunks.",
+          "description_truncated": false
+        },
+        {
+          "id": "chick-fil-a-sac-salads-cobb",
+          "name": "Cobb",
+          "categories": [
+            "Salads"
+          ],
+          "price": 9.89,
+          "price_cents": 989,
+          "calories": {
+            "min": 540,
+            "max": 540
+          },
+          "description": "Chick-fil-A nuggets, freshly breaded and pressure-cooked, sliced and served on a fresh bed of mixed greens, topped with roa…",
+          "description_truncated": true
+        },
+        {
+          "id": "chick-fil-a-sac-salads-spicy-southwest",
+          "name": "Spicy Southwest",
+          "categories": [
+            "Salads"
+          ],
+          "price": 10.09,
+          "price_cents": 1009,
+          "calories": {
+            "min": 450,
+            "max": 450
+          },
+          "description": "Slices of grilled spicy chicken breast served on a fresh bed of mixed greens, topped with grape tomatoes, a blend of Monterey Jack…",
+          "description_truncated": true
+        },
+        {
+          "id": "chick-fil-a-sac-salads-market",
+          "name": "Market",
+          "categories": [
+            "Salads"
+          ],
+          "price": 10.09,
+          "price_cents": 1009,
+          "calories": {
+            "min": 250,
+            "max": 250
+          },
+          "description": "Sliced grilled chicken breast served on a fresh bed of mixed greens, topped with crumbled blue cheese and a…",
+          "description_truncated": true
+        }
+      ],
+      "notes": [
+        "Prices are the displayed menu prices, not checkout totals. Item modifiers, option prices, and availability were not inspected.",
+        "Null calories or descriptions were not displayed. Descriptions ending with an ellipsis were truncated on-screen.",
+        "The personalized Order again section was excluded because its items are already listed in the regular menu. Frosted Coffee is a single item listed in both Coffee and Treats. Meals and separate entrees retain their separate prices and IDs.",
+        "IDs are locally generated for FlexShare, not Grubhub item IDs."
+      ]
+    },
+    {
+      "restaurant": {
+        "name": "Eiffel Pizza",
+        "address": "2100 South Floyd St",
+        "currency": "USD"
+      },
+      "source": {
+        "type": "screen_recording",
+        "filename": "ScreenRecording_12-19-2026 17-31-28_1.mp4",
+        "date": "2026-12-19"
+      },
+      "categories": [
+        "LTO",
+        "Full Pizza Pies",
+        "Wings",
+        "Dessert",
+        "Drinks",
+        "Burger",
+        "Pasta",
+        "Sides"
+      ],
+      "item_count": 22,
+      "items": [
+        {
+          "id": "eiffel-pizza-lto-cheese-sticks-5pc",
+          "name": "Cheese Sticks (5pc)",
+          "categories": [
+            "LTO"
+          ],
+          "price": 6.99,
+          "price_cents": 699,
+          "calories": {
+            "min": 360,
+            "max": 360
+          },
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "eiffel-pizza-lto-6-piece-boneless-buffalo-wings",
+          "name": "6 Piece Boneless Buffalo Wings",
+          "categories": [
+            "LTO"
+          ],
+          "price": 9.29,
+          "price_cents": 929,
+          "calories": {
+            "min": 390,
+            "max": 390
+          },
+          "description": "Freshly cooked boneless buffalo wings with your choice of sauces.",
+          "description_truncated": false
+        },
+        {
+          "id": "eiffel-pizza-lto-12-piece-boneless-buffalo-wings",
+          "name": "12 Piece Boneless Buffalo Wings",
+          "categories": [
+            "LTO"
+          ],
+          "price": 13.39,
+          "price_cents": 1339,
+          "calories": {
+            "min": 780,
+            "max": 780
+          },
+          "description": "Freshly prepared boneless buffalo wings with your choice of sauce.",
+          "description_truncated": false
+        },
+        {
+          "id": "eiffel-pizza-lto-spicy-ginger-chicken-pizza",
+          "name": "Spicy Ginger Chicken Pizza",
+          "categories": [
+            "LTO"
+          ],
+          "price": 11.39,
+          "price_cents": 1139,
+          "calories": {
+            "min": 1040,
+            "max": 1040
+          },
+          "description": "Chicken, sliced ginger and red onion topped with a spicy ginger glaze",
+          "description_truncated": false
+        },
+        {
+          "id": "eiffel-pizza-full-pizza-pies-cheese-pizza",
+          "name": "Cheese Pizza",
+          "categories": [
+            "Full Pizza Pies"
+          ],
+          "price": 9.29,
+          "price_cents": 929,
+          "calories": {
+            "min": 510,
+            "max": 960
+          },
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "eiffel-pizza-full-pizza-pies-pepperoni-pizza",
+          "name": "Pepperoni Pizza",
+          "categories": [
+            "Full Pizza Pies"
+          ],
+          "price": 10.29,
+          "price_cents": 1029,
+          "calories": {
+            "min": 510,
+            "max": 960
+          },
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "eiffel-pizza-full-pizza-pies-meat-lover-pizza",
+          "name": "Meat Lover Pizza",
+          "categories": [
+            "Full Pizza Pies"
+          ],
+          "price": 11.39,
+          "price_cents": 1139,
+          "calories": {
+            "min": 510,
+            "max": 966
+          },
+          "description": "Halal ground beef and bacon, tomatoes, mozzarella",
+          "description_truncated": false
+        },
+        {
+          "id": "eiffel-pizza-full-pizza-pies-bbq-chicken-pizza",
+          "name": "BBQ Chicken Pizza",
+          "categories": [
+            "Full Pizza Pies"
+          ],
+          "price": 11.39,
+          "price_cents": 1139,
+          "calories": {
+            "min": 510,
+            "max": 963
+          },
+          "description": "Homemade BBQ sauce, fresh grilled chicken & mozzarella.",
+          "description_truncated": false
+        },
+        {
+          "id": "eiffel-pizza-full-pizza-pies-buffalo-chicken-pizza",
+          "name": "Buffalo Chicken Pizza",
+          "categories": [
+            "Full Pizza Pies"
+          ],
+          "price": 11.39,
+          "price_cents": 1139,
+          "calories": {
+            "min": 510,
+            "max": 962
+          },
+          "description": "Homemade buffalo sauce, mozzarella, grilled chicken, grilled tri-color bell peppers, grape tomatoes & arugula.",
+          "description_truncated": false
+        },
+        {
+          "id": "eiffel-pizza-full-pizza-pies-chicken-bacon-ranch-pizza",
+          "name": "Chicken Bacon Ranch Pizza",
+          "categories": [
+            "Full Pizza Pies"
+          ],
+          "price": 11.39,
+          "price_cents": 1139,
+          "calories": {
+            "min": 510,
+            "max": 965
+          },
+          "description": "Homemade ranch sauce, mozzarella, grilled chicken & beef bacon.",
+          "description_truncated": false
+        },
+        {
+          "id": "eiffel-pizza-full-pizza-pies-brisket-pizza",
+          "name": "Brisket Pizza",
+          "categories": [
+            "Full Pizza Pies"
+          ],
+          "price": 11.39,
+          "price_cents": 1139,
+          "calories": {
+            "min": 900,
+            "max": 900
+          },
+          "description": "Homemade BBQ sauce, smoked brisket, caramelized onions & mozzarella.",
+          "description_truncated": false
+        },
+        {
+          "id": "eiffel-pizza-full-pizza-pies-margherita-pizza",
+          "name": "Margherita Pizza",
+          "categories": [
+            "Full Pizza Pies"
+          ],
+          "price": 11.39,
+          "price_cents": 1139,
+          "calories": {
+            "min": 510,
+            "max": 964
+          },
+          "description": "Pizza sauce, fresh mozzarella, oregano, and fresh basil.",
+          "description_truncated": false
+        },
+        {
+          "id": "eiffel-pizza-full-pizza-pies-cheese-bread",
+          "name": "Cheese Bread",
+          "categories": [
+            "Full Pizza Pies"
+          ],
+          "price": 8.29,
+          "price_cents": 829,
+          "calories": null,
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "eiffel-pizza-wings-6-piece-wings",
+          "name": "6-Piece Wings",
+          "categories": [
+            "Wings"
+          ],
+          "price": 9.29,
+          "price_cents": 929,
+          "calories": {
+            "min": 350,
+            "max": 820
+          },
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "eiffel-pizza-wings-12-piece-wings",
+          "name": "12-Piece Wings",
+          "categories": [
+            "Wings"
+          ],
+          "price": 13.39,
+          "price_cents": 1339,
+          "calories": {
+            "min": 650,
+            "max": 1050
+          },
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "eiffel-pizza-dessert-tiramisu",
+          "name": "Tiramisu",
+          "categories": [
+            "Dessert"
+          ],
+          "price": 6.19,
+          "price_cents": 619,
+          "calories": {
+            "min": 570,
+            "max": 570
+          },
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "eiffel-pizza-drinks-fountain-drink",
+          "name": "Fountain Drink",
+          "categories": [
+            "Drinks"
+          ],
+          "price": 2.59,
+          "price_cents": 259,
+          "calories": {
+            "min": 0,
+            "max": 270
+          },
+          "description": "Pepsi products.",
+          "description_truncated": false
+        },
+        {
+          "id": "eiffel-pizza-burger-smashburger",
+          "name": "Smashburger",
+          "categories": [
+            "Burger"
+          ],
+          "price": 10.29,
+          "price_cents": 1029,
+          "calories": null,
+          "description": "Smashburger with pepper jack, lettuce, tomato, onion, pickles, and our signature smash sauce served on a bun",
+          "description_truncated": false
+        },
+        {
+          "id": "eiffel-pizza-burger-impossible-burger",
+          "name": "Impossible Burger",
+          "categories": [
+            "Burger"
+          ],
+          "price": 11.39,
+          "price_cents": 1139,
+          "calories": {
+            "min": 350,
+            "max": 820
+          },
+          "description": "Impossible Burger with pepper jack, lettuce, tomato, onion, pickles, and our signature smash sauce served on a bun, served with fries and a beverage",
+          "description_truncated": false
+        },
+        {
+          "id": "eiffel-pizza-pasta-pasta",
+          "name": "Pasta",
+          "categories": [
+            "Pasta"
+          ],
+          "price": 13.39,
+          "price_cents": 1339,
+          "calories": null,
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "eiffel-pizza-sides-fries",
+          "name": "Fries",
+          "categories": [
+            "Sides"
+          ],
+          "price": 4.09,
+          "price_cents": 409,
+          "calories": null,
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "eiffel-pizza-sides-cheese-fries",
+          "name": "Cheese Fries",
+          "categories": [
+            "Sides"
+          ],
+          "price": 5.19,
+          "price_cents": 519,
+          "calories": null,
+          "description": null,
+          "description_truncated": false
+        }
+      ],
+      "notes": [
+        "Prices are the displayed menu prices, not checkout totals. Item modifiers, option prices, and availability were not inspected.",
+        "Null calories or descriptions were not displayed. The spacing in '6 Piece Boneless Buffalo Wings' was normalized from '6 PieceBoneless Buffalo Wings'.",
+        "IDs are locally generated for FlexShare, not Grubhub item IDs."
+      ]
+    },
+    {
+      "restaurant": {
+        "name": "Freshens",
+        "address": "2100 South Floyd St.",
+        "currency": "USD"
+      },
+      "source": {
+        "type": "screen_recording",
+        "filename": "ScreenRecording_12-19-2026 17-34-15_1.mp4",
+        "date": "2026-12-19"
+      },
+      "categories": [
+        "Salads",
+        "Flatbreads",
+        "Rice Bowls",
+        "Pocket Dippers",
+        "Crunchadillas",
+        "Fresh Blended Smoothies",
+        "Drink"
+      ],
+      "item_count": 42,
+      "items": [
+        {
+          "id": "freshens-salads-avocado-cobb",
+          "name": "Avocado Cobb",
+          "categories": [
+            "Salads"
+          ],
+          "price": 8.69,
+          "price_cents": 869,
+          "calories": {
+            "min": 440,
+            "max": 440
+          },
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "freshens-salads-caesar",
+          "name": "Caesar",
+          "categories": [
+            "Salads"
+          ],
+          "price": 8.69,
+          "price_cents": 869,
+          "calories": {
+            "min": 440,
+            "max": 440
+          },
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "freshens-salads-sw-chipotle",
+          "name": "SW Chipotle",
+          "categories": [
+            "Salads"
+          ],
+          "price": 8.69,
+          "price_cents": 869,
+          "calories": {
+            "min": 400,
+            "max": 400
+          },
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "freshens-salads-harvest",
+          "name": "Harvest",
+          "categories": [
+            "Salads"
+          ],
+          "price": 8.69,
+          "price_cents": 869,
+          "calories": {
+            "min": 460,
+            "max": 460
+          },
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "freshens-salads-create-your-own",
+          "name": "Create Your Own",
+          "categories": [
+            "Salads"
+          ],
+          "price": 8.69,
+          "price_cents": 869,
+          "calories": null,
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "freshens-flatbreads-bbq-bacon-chicken-flatbread",
+          "name": "BBQ Bacon Chicken Flatbread",
+          "categories": [
+            "Flatbreads"
+          ],
+          "price": 7.79,
+          "price_cents": 779,
+          "calories": {
+            "min": 660,
+            "max": 660
+          },
+          "description": "Chicken, bacon, romaine, cheddar jack and Sweet Baby Ray’s BBQ sauce.",
+          "description_truncated": false
+        },
+        {
+          "id": "freshens-flatbreads-pesto-chicken-flatbread",
+          "name": "Pesto Chicken Flatbread",
+          "categories": [
+            "Flatbreads"
+          ],
+          "price": 7.79,
+          "price_cents": 779,
+          "calories": {
+            "min": 600,
+            "max": 600
+          },
+          "description": "Chicken, provolone, red peppers, fresh baby spinach and pesto.",
+          "description_truncated": false
+        },
+        {
+          "id": "freshens-flatbreads-chipotle-chicken-club-flatbread",
+          "name": "Chipotle Chicken Club Flatbread",
+          "categories": [
+            "Flatbreads"
+          ],
+          "price": 7.79,
+          "price_cents": 779,
+          "calories": {
+            "min": 670,
+            "max": 670
+          },
+          "description": "Chicken, tomatoes, romaine, provolone, bacon and chipotle ranch dressing.",
+          "description_truncated": false
+        },
+        {
+          "id": "freshens-flatbreads-hot-honey-chicken-flatbread",
+          "name": "Hot Honey Chicken Flatbread",
+          "categories": [
+            "Flatbreads"
+          ],
+          "price": 7.79,
+          "price_cents": 779,
+          "calories": null,
+          "description": "Hot honey sauce, chicken, romaine, cheddar jack, bacon, tomatoes.",
+          "description_truncated": false
+        },
+        {
+          "id": "freshens-flatbreads-chicken-bacon-avocado-flatbread",
+          "name": "Chicken Bacon Avocado Flatbread",
+          "categories": [
+            "Flatbreads"
+          ],
+          "price": 7.79,
+          "price_cents": 779,
+          "calories": null,
+          "description": "Creamy garlic sauce, chicken, bacon, smashed avocado, spinach, tomatoes.",
+          "description_truncated": false
+        },
+        {
+          "id": "freshens-rice-bowls-mexican-rice-bowl",
+          "name": "Mexican Rice Bowl",
+          "categories": [
+            "Rice Bowls"
+          ],
+          "price": 8.09,
+          "price_cents": 809,
+          "calories": {
+            "min": 710,
+            "max": 710
+          },
+          "description": "Chicken, black beans, salsa, corn, red onion, cheddar jack, lettuce, chipotle ranch dressing and white rice.",
+          "description_truncated": false
+        },
+        {
+          "id": "freshens-rice-bowls-power-protein-rice-bowl",
+          "name": "Power Protein Rice Bowl",
+          "categories": [
+            "Rice Bowls"
+          ],
+          "price": 8.09,
+          "price_cents": 809,
+          "calories": {
+            "min": 700,
+            "max": 700
+          },
+          "description": "Black beans, chicken, egg, bacon, tomatoes, cheddar jack, lettuce and Buffalo ranch dressing with a brown rice and quinoa ble…",
+          "description_truncated": true
+        },
+        {
+          "id": "freshens-rice-bowls-buffalo-chicken-rice-bowl",
+          "name": "Buffalo Chicken Rice Bowl",
+          "categories": [
+            "Rice Bowls"
+          ],
+          "price": 8.09,
+          "price_cents": 809,
+          "calories": {
+            "min": 600,
+            "max": 600
+          },
+          "description": "Buffalo ranch, chicken, bacon, Gorgonzola, tomatoes, carrots, lettuce and white rice.",
+          "description_truncated": false
+        },
+        {
+          "id": "freshens-rice-bowls-kc-bbq-rice-bowl",
+          "name": "KC BBQ Rice Bowl",
+          "categories": [
+            "Rice Bowls"
+          ],
+          "price": 8.09,
+          "price_cents": 809,
+          "calories": {
+            "min": 610,
+            "max": 610
+          },
+          "description": "Sweet Baby Ray’s® BBQ sauce, chicken, bacon, corn, tomatoes, cheddar jack, red onion, lettuce and white rice.",
+          "description_truncated": false
+        },
+        {
+          "id": "freshens-rice-bowls-thai-chicken-rice-bowl",
+          "name": "Thai Chicken Rice Bowl",
+          "categories": [
+            "Rice Bowls"
+          ],
+          "price": 8.09,
+          "price_cents": 809,
+          "calories": {
+            "min": 550,
+            "max": 550
+          },
+          "description": "Peanut free Asian Thai dressing, chicken, lettuce, carrots, cabbage, cucumber, black sesame seeds, white rice.",
+          "description_truncated": false
+        },
+        {
+          "id": "freshens-rice-bowls-frito-grande-rice-bowl",
+          "name": "Frito Grande Rice Bowl",
+          "categories": [
+            "Rice Bowls"
+          ],
+          "price": 8.09,
+          "price_cents": 809,
+          "calories": {
+            "min": 690,
+            "max": 690
+          },
+          "description": "Chicken*, Fritos® corn chips, refried beans, corn, queso, lettuce, Chipotle sauce, white rice",
+          "description_truncated": false
+        },
+        {
+          "id": "freshens-rice-bowls-meatless-mexican-rice-bowl",
+          "name": "Meatless Mexican Rice Bowl",
+          "categories": [
+            "Rice Bowls"
+          ],
+          "price": 8.09,
+          "price_cents": 809,
+          "calories": {
+            "min": 710,
+            "max": 710
+          },
+          "description": "Quorn meatless chicken, black beans, salsa, corn, red onions, cheddar jack, lettuce, chipotle ranch dressing, white rice.",
+          "description_truncated": false
+        },
+        {
+          "id": "freshens-rice-bowls-baja-queso-rice-bowl",
+          "name": "Baja Queso Rice Bowl",
+          "categories": [
+            "Rice Bowls"
+          ],
+          "price": 8.09,
+          "price_cents": 809,
+          "calories": {
+            "min": 680,
+            "max": 680
+          },
+          "description": "Chicken, queso blanco, corn, salsa, lettuce, chipotle ranch dressing and white rice.",
+          "description_truncated": false
+        },
+        {
+          "id": "freshens-rice-bowls-create-your-own",
+          "name": "Create Your Own",
+          "categories": [
+            "Rice Bowls"
+          ],
+          "price": 8.09,
+          "price_cents": 809,
+          "calories": null,
+          "description": "Choose rice, protein, dressing and fresh veggies.",
+          "description_truncated": false
+        },
+        {
+          "id": "freshens-pocket-dippers-pocket-dippers",
+          "name": "Pocket Dippers",
+          "categories": [
+            "Pocket Dippers"
+          ],
+          "price": 7.99,
+          "price_cents": 799,
+          "calories": {
+            "min": 560,
+            "max": 560
+          },
+          "description": "Chicken, cheddar jack, avocado lime ranch, and white rice folded up in a warm tortilla. Served with your choice of dipping sauce.",
+          "description_truncated": false
+        },
+        {
+          "id": "freshens-crunchadillas-chicken-bacon-ranch-crunchadilla",
+          "name": "Chicken Bacon Ranch Crunchadilla",
+          "categories": [
+            "Crunchadillas"
+          ],
+          "price": 7.79,
+          "price_cents": 779,
+          "calories": {
+            "min": 690,
+            "max": 690
+          },
+          "description": "Chicken, cheddar-jack, bacon, lettuce, tostada chips, ranch dressing, wrapped in a flour tortilla",
+          "description_truncated": false
+        },
+        {
+          "id": "freshens-crunchadillas-the-cowboy-crunchadilla",
+          "name": "The Cowboy Crunchadilla",
+          "categories": [
+            "Crunchadillas"
+          ],
+          "price": 7.79,
+          "price_cents": 779,
+          "calories": {
+            "min": 640,
+            "max": 640
+          },
+          "description": "Chicken, bacon, cheddar-jack, lettuce, crispy tostada, BBQ sauce, wrapped in a flour tortilla",
+          "description_truncated": false
+        },
+        {
+          "id": "freshens-crunchadillas-on-the-border-crunchadilla",
+          "name": "On the Border Crunchadilla",
+          "categories": [
+            "Crunchadillas"
+          ],
+          "price": 7.79,
+          "price_cents": 779,
+          "calories": {
+            "min": 670,
+            "max": 670
+          },
+          "description": "Chicken, refried beans, salsa, cheddar-jack, crispy tostada, chipotle ranch dressing, wrapped in a flour tortilla",
+          "description_truncated": false
+        },
+        {
+          "id": "freshens-crunchadillas-supreme-crunchadilla",
+          "name": "Supreme Crunchadilla",
+          "categories": [
+            "Crunchadillas"
+          ],
+          "price": 7.79,
+          "price_cents": 779,
+          "calories": {
+            "min": 710,
+            "max": 710
+          },
+          "description": "Chicken, cheddar-jack, tomatoes, lettuce, crispy tostada, chipotle ranch dressing, wrapped in a flour tortilla",
+          "description_truncated": false
+        },
+        {
+          "id": "freshens-crunchadillas-chicken-avocado-crunchadilla",
+          "name": "Chicken Avocado Crunchadilla",
+          "categories": [
+            "Crunchadillas"
+          ],
+          "price": 7.79,
+          "price_cents": 779,
+          "calories": {
+            "min": 650,
+            "max": 650
+          },
+          "description": "Chicken, provolone, lettuce, tomatoes, bacon, crispy tostada, avocado lime ranch dressing, wrapped in a flour tortilla",
+          "description_truncated": false
+        },
+        {
+          "id": "freshens-fresh-blended-smoothies-acai-berry-smoothie",
+          "name": "Acai Berry Smoothie",
+          "categories": [
+            "Fresh Blended Smoothies"
+          ],
+          "price": 6.99,
+          "price_cents": 699,
+          "calories": {
+            "min": 310,
+            "max": 410
+          },
+          "description": "Organic acai, strawberries, bananas, blueberries, granola.",
+          "description_truncated": false
+        },
+        {
+          "id": "freshens-fresh-blended-smoothies-bangin-berry-smoothie",
+          "name": "Bangin' Berry Smoothie",
+          "categories": [
+            "Fresh Blended Smoothies"
+          ],
+          "price": 6.99,
+          "price_cents": 699,
+          "calories": {
+            "min": 260,
+            "max": 490
+          },
+          "description": "Pomegranate, raspberries, blueberries and bananas.",
+          "description_truncated": false
+        },
+        {
+          "id": "freshens-fresh-blended-smoothies-caribbean-craze-smoothie",
+          "name": "Caribbean Craze Smoothie",
+          "categories": [
+            "Fresh Blended Smoothies"
+          ],
+          "price": 6.99,
+          "price_cents": 699,
+          "calories": {
+            "min": 230,
+            "max": 440
+          },
+          "description": "Bananas and strawberries.",
+          "description_truncated": false
+        },
+        {
+          "id": "freshens-fresh-blended-smoothies-lime-berry-smoothie",
+          "name": "Lime Berry Smoothie",
+          "categories": [
+            "Fresh Blended Smoothies"
+          ],
+          "price": 6.99,
+          "price_cents": 699,
+          "calories": null,
+          "description": "Strawberries, pineapple, kiwi-lime, orange",
+          "description_truncated": false
+        },
+        {
+          "id": "freshens-fresh-blended-smoothies-lucky-7-smoothie",
+          "name": "Lucky 7 Smoothie",
+          "categories": [
+            "Fresh Blended Smoothies"
+          ],
+          "price": 6.99,
+          "price_cents": 699,
+          "calories": null,
+          "description": "Pomegranate, raspberries, blueberries, mango, peach, strawberries, bananas",
+          "description_truncated": false
+        },
+        {
+          "id": "freshens-fresh-blended-smoothies-mango-me-crazy-smoothie",
+          "name": "Mango Me Crazy Smoothie",
+          "categories": [
+            "Fresh Blended Smoothies"
+          ],
+          "price": 6.99,
+          "price_cents": 699,
+          "calories": {
+            "min": 250,
+            "max": 460
+          },
+          "description": "Mango and pineapple.",
+          "description_truncated": false
+        },
+        {
+          "id": "freshens-fresh-blended-smoothies-maui-mango-smoothie",
+          "name": "Maui Mango Smoothie",
+          "categories": [
+            "Fresh Blended Smoothies"
+          ],
+          "price": 6.99,
+          "price_cents": 699,
+          "calories": {
+            "min": 280,
+            "max": 560
+          },
+          "description": "Mango, strawberries and bananas.",
+          "description_truncated": false
+        },
+        {
+          "id": "freshens-fresh-blended-smoothies-orange-sunrise-smoothie",
+          "name": "Orange Sunrise Smoothie",
+          "categories": [
+            "Fresh Blended Smoothies"
+          ],
+          "price": 6.99,
+          "price_cents": 699,
+          "calories": {
+            "min": 250,
+            "max": 480
+          },
+          "description": "Pineapple, strawberries, bananas and orange.",
+          "description_truncated": false
+        },
+        {
+          "id": "freshens-fresh-blended-smoothies-peach-on-the-beach-smoothie",
+          "name": "Peach on the Beach Smoothie",
+          "categories": [
+            "Fresh Blended Smoothies"
+          ],
+          "price": 6.99,
+          "price_cents": 699,
+          "calories": {
+            "min": 260,
+            "max": 500
+          },
+          "description": "Peaches, strawberries, mango and orange.",
+          "description_truncated": false
+        },
+        {
+          "id": "freshens-fresh-blended-smoothies-tropical-therapy-smoothie",
+          "name": "Tropical Therapy Smoothie",
+          "categories": [
+            "Fresh Blended Smoothies"
+          ],
+          "price": 6.99,
+          "price_cents": 699,
+          "calories": {
+            "min": 390,
+            "max": 670
+          },
+          "description": "Pineapple, coconut and kiwi-lime.",
+          "description_truncated": false
+        },
+        {
+          "id": "freshens-fresh-blended-smoothies-wild-strawberry-smoothie",
+          "name": "Wild Strawberry Smoothie",
+          "categories": [
+            "Fresh Blended Smoothies"
+          ],
+          "price": 6.99,
+          "price_cents": 699,
+          "calories": {
+            "min": 240,
+            "max": 450
+          },
+          "description": "Strawberries and kiwi-lime.",
+          "description_truncated": false
+        },
+        {
+          "id": "freshens-fresh-blended-smoothies-goin-green-smoothie",
+          "name": "Goin' Green Smoothie",
+          "categories": [
+            "Fresh Blended Smoothies"
+          ],
+          "price": 6.99,
+          "price_cents": 699,
+          "calories": {
+            "min": 230,
+            "max": 420
+          },
+          "description": "Fresh kale, spinach, mango and pineapple.",
+          "description_truncated": false
+        },
+        {
+          "id": "freshens-fresh-blended-smoothies-powerhouse-protein-smoothie",
+          "name": "Powerhouse Protein Smoothie",
+          "categories": [
+            "Fresh Blended Smoothies"
+          ],
+          "price": 6.99,
+          "price_cents": 699,
+          "calories": {
+            "min": 420,
+            "max": 770
+          },
+          "description": "SunButter, bananas, cocoa, yogurt and vanilla protein.",
+          "description_truncated": false
+        },
+        {
+          "id": "freshens-fresh-blended-smoothies-power-jam-smoothie",
+          "name": "Power Jam Smoothie",
+          "categories": [
+            "Fresh Blended Smoothies"
+          ],
+          "price": 6.99,
+          "price_cents": 699,
+          "calories": null,
+          "description": "Pomegranate, raspberries, SunButter® and vanilla protein. (26g Protein)",
+          "description_truncated": false
+        },
+        {
+          "id": "freshens-fresh-blended-smoothies-super-c-immune-support",
+          "name": "Super C Immune Support",
+          "categories": [
+            "Fresh Blended Smoothies"
+          ],
+          "price": 6.99,
+          "price_cents": 699,
+          "calories": {
+            "min": 260,
+            "max": 340
+          },
+          "description": "Strawberries, pineapple, bananas, orange & immunity boost.",
+          "description_truncated": false
+        },
+        {
+          "id": "freshens-fresh-blended-smoothies-cookie-crunch-protein-smoothie",
+          "name": "Cookie Crunch Protein Smoothie",
+          "categories": [
+            "Fresh Blended Smoothies"
+          ],
+          "price": 6.99,
+          "price_cents": 699,
+          "calories": null,
+          "description": "Cookies 'n cream protein, SunButter® and yogurt. (26g Protein)",
+          "description_truncated": false
+        },
+        {
+          "id": "freshens-drink-fountain-drink",
+          "name": "Fountain Drink",
+          "categories": [
+            "Drink"
+          ],
+          "price": 2.69,
+          "price_cents": 269,
+          "calories": null,
+          "description": null,
+          "description_truncated": false
+        }
+      ],
+      "notes": [
+        "Prices are the displayed menu prices, not checkout totals. Item modifiers, option prices, and availability were not inspected.",
+        "Null calories or descriptions were not displayed. A description ending with an ellipsis was truncated on-screen.",
+        "The two identically named Fresh Blended Smoothies sections are combined into one category; all 16 smoothies are retained. The two Create Your Own items are separate items in Salads and Rice Bowls.",
+        "IDs are locally generated for FlexShare, not Grubhub item IDs."
+      ]
+    },
+    {
+      "restaurant": {
+        "name": "Einstein Bros. Bagels",
+        "address": "2216 S. First Street Walk",
+        "currency": "USD"
+      },
+      "source": {
+        "type": "screen_recording",
+        "filename": "ScreenRecording_12-19-2026 18-32-07_1.mp4",
+        "date": "2026-12-19"
+      },
+      "categories": [
+        "Hot Drinks",
+        "Iced Drinks",
+        "Frozen Drinks",
+        "Fresh-Baked Bagels",
+        "Egg Sandwiches",
+        "Signature Sandwiches",
+        "Deli Sandwiches",
+        "Hot Sandwiches",
+        "Salads &Sides",
+        "Sides & Snacks",
+        "Desserts",
+        "Grab & Go"
+      ],
+      "item_count": 79,
+      "items": [
+        {
+          "id": "einstein-bros-bagels-hot-drinks-fresh-brewed-coffee",
+          "name": "Fresh Brewed Coffee",
+          "categories": [
+            "Hot Drinks"
+          ],
+          "price": 2.99,
+          "price_cents": 299,
+          "calories": {
+            "min": 5,
+            "max": 5
+          },
+          "description": "Medium 16 oz.",
+          "description_truncated": false
+        },
+        {
+          "id": "einstein-bros-bagels-hot-drinks-hot-tea",
+          "name": "Hot Tea",
+          "categories": [
+            "Hot Drinks"
+          ],
+          "price": 3.39,
+          "price_cents": 339,
+          "calories": {
+            "min": 5,
+            "max": 5
+          },
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "einstein-bros-bagels-hot-drinks-hot-mocha",
+          "name": "Hot Mocha",
+          "categories": [
+            "Hot Drinks"
+          ],
+          "price": 5.39,
+          "price_cents": 539,
+          "calories": {
+            "min": 270,
+            "max": 430
+          },
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "einstein-bros-bagels-hot-drinks-hot-latte",
+          "name": "Hot Latte",
+          "categories": [
+            "Hot Drinks"
+          ],
+          "price": 4.49,
+          "price_cents": 449,
+          "calories": {
+            "min": 120,
+            "max": 170
+          },
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "einstein-bros-bagels-hot-drinks-cappuccino",
+          "name": "Cappuccino",
+          "categories": [
+            "Hot Drinks"
+          ],
+          "price": 4.49,
+          "price_cents": 449,
+          "calories": {
+            "min": 90,
+            "max": 160
+          },
+          "description": "Medium 16 oz.",
+          "description_truncated": false
+        },
+        {
+          "id": "einstein-bros-bagels-hot-drinks-hot-chai-tea-latte",
+          "name": "Hot Chai Tea Latte",
+          "categories": [
+            "Hot Drinks"
+          ],
+          "price": 4.39,
+          "price_cents": 439,
+          "calories": {
+            "min": 200,
+            "max": 310
+          },
+          "description": "Medium 16 oz.",
+          "description_truncated": false
+        },
+        {
+          "id": "einstein-bros-bagels-hot-drinks-hot-chocolate",
+          "name": "Hot Chocolate",
+          "categories": [
+            "Hot Drinks"
+          ],
+          "price": 4.29,
+          "price_cents": 429,
+          "calories": {
+            "min": 270,
+            "max": 430
+          },
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "einstein-bros-bagels-hot-drinks-hot-caramel-macchiato",
+          "name": "Hot Caramel Macchiato",
+          "categories": [
+            "Hot Drinks"
+          ],
+          "price": 5.59,
+          "price_cents": 559,
+          "calories": {
+            "min": 270,
+            "max": 440
+          },
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "einstein-bros-bagels-hot-drinks-creme-brulee-latte",
+          "name": "Creme Brulee Latte",
+          "categories": [
+            "Hot Drinks"
+          ],
+          "price": 3.69,
+          "price_cents": 369,
+          "calories": null,
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "einstein-bros-bagels-iced-drinks-iced-tea",
+          "name": "Iced Tea",
+          "categories": [
+            "Iced Drinks"
+          ],
+          "price": 2.89,
+          "price_cents": 289,
+          "calories": {
+            "min": 5,
+            "max": 5
+          },
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "einstein-bros-bagels-iced-drinks-iced-coffee",
+          "name": "Iced Coffee",
+          "categories": [
+            "Iced Drinks"
+          ],
+          "price": 3.69,
+          "price_cents": 369,
+          "calories": null,
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "einstein-bros-bagels-iced-drinks-iced-mocha",
+          "name": "Iced Mocha",
+          "categories": [
+            "Iced Drinks"
+          ],
+          "price": 4.99,
+          "price_cents": 499,
+          "calories": {
+            "min": 410,
+            "max": 570
+          },
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "einstein-bros-bagels-iced-drinks-iced-latte",
+          "name": "Iced Latte",
+          "categories": [
+            "Iced Drinks"
+          ],
+          "price": 4.49,
+          "price_cents": 449,
+          "calories": {
+            "min": 220,
+            "max": 300
+          },
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "einstein-bros-bagels-iced-drinks-iced-chai-tea-latte",
+          "name": "Iced Chai Tea Latte",
+          "categories": [
+            "Iced Drinks"
+          ],
+          "price": 4.39,
+          "price_cents": 439,
+          "calories": {
+            "min": 240,
+            "max": 320
+          },
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "einstein-bros-bagels-iced-drinks-iced-caramel-macchiato",
+          "name": "Iced Caramel Macchiato",
+          "categories": [
+            "Iced Drinks"
+          ],
+          "price": 5.59,
+          "price_cents": 559,
+          "calories": {
+            "min": 370,
+            "max": 480
+          },
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "einstein-bros-bagels-iced-drinks-cold-brew",
+          "name": "Cold Brew",
+          "categories": [
+            "Iced Drinks"
+          ],
+          "price": 3.49,
+          "price_cents": 349,
+          "calories": null,
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "einstein-bros-bagels-iced-drinks-vanilla-cream-cold-brew",
+          "name": "Vanilla Cream Cold Brew",
+          "categories": [
+            "Iced Drinks"
+          ],
+          "price": 4.49,
+          "price_cents": 449,
+          "calories": null,
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "einstein-bros-bagels-iced-drinks-chocolate-cream-cold-brew",
+          "name": "Chocolate Cream Cold Brew",
+          "categories": [
+            "Iced Drinks"
+          ],
+          "price": 4.49,
+          "price_cents": 449,
+          "calories": {
+            "min": 420,
+            "max": 580
+          },
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "einstein-bros-bagels-iced-drinks-caramel-cream-cold-brew",
+          "name": "Caramel Cream Cold Brew",
+          "categories": [
+            "Iced Drinks"
+          ],
+          "price": 4.49,
+          "price_cents": 449,
+          "calories": {
+            "min": 220,
+            "max": 300
+          },
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "einstein-bros-bagels-iced-drinks-mocktails",
+          "name": "Mocktails",
+          "categories": [
+            "Iced Drinks"
+          ],
+          "price": 2.99,
+          "price_cents": 299,
+          "calories": null,
+          "description": "Mocktails LTO",
+          "description_truncated": false
+        },
+        {
+          "id": "einstein-bros-bagels-iced-drinks-iced-creme-brulee-latte",
+          "name": "Iced Creme Brulee Latte",
+          "categories": [
+            "Iced Drinks"
+          ],
+          "price": 3.69,
+          "price_cents": 369,
+          "calories": null,
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "einstein-bros-bagels-iced-drinks-creme-brulee-cold-brew",
+          "name": "Creme Brulee Cold Brew",
+          "categories": [
+            "Iced Drinks"
+          ],
+          "price": 4.49,
+          "price_cents": 449,
+          "calories": null,
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "einstein-bros-bagels-iced-drinks-creme-brulee-cold-brew-shake",
+          "name": "Creme Brulee Cold Brew Shake",
+          "categories": [
+            "Iced Drinks"
+          ],
+          "price": 5.29,
+          "price_cents": 529,
+          "calories": null,
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "einstein-bros-bagels-frozen-drinks-vanilla-cold-brew-shake",
+          "name": "Vanilla cold brew shake",
+          "categories": [
+            "Frozen Drinks"
+          ],
+          "price": 5.29,
+          "price_cents": 529,
+          "calories": null,
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "einstein-bros-bagels-frozen-drinks-caramel-cold-brew-shake",
+          "name": "Caramel Cold brew shake",
+          "categories": [
+            "Frozen Drinks"
+          ],
+          "price": 5.29,
+          "price_cents": 529,
+          "calories": {
+            "min": 310,
+            "max": 400
+          },
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "einstein-bros-bagels-frozen-drinks-chocolate-cold-brew-shake",
+          "name": "Chocolate cold brew shake",
+          "categories": [
+            "Frozen Drinks"
+          ],
+          "price": 5.29,
+          "price_cents": 529,
+          "calories": null,
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "einstein-bros-bagels-frozen-drinks-strawberry-banana-smoothie",
+          "name": "Strawberry Banana Smoothie",
+          "categories": [
+            "Frozen Drinks"
+          ],
+          "price": 5.29,
+          "price_cents": 529,
+          "calories": {
+            "min": 350,
+            "max": 500
+          },
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "einstein-bros-bagels-frozen-drinks-chocolate-shake",
+          "name": "Chocolate shake",
+          "categories": [
+            "Frozen Drinks"
+          ],
+          "price": 5.19,
+          "price_cents": 519,
+          "calories": {
+            "min": 400,
+            "max": 680
+          },
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "einstein-bros-bagels-frozen-drinks-vanilla-shake",
+          "name": "Vanilla Shake",
+          "categories": [
+            "Frozen Drinks"
+          ],
+          "price": 5.19,
+          "price_cents": 519,
+          "calories": {
+            "min": 420,
+            "max": 700
+          },
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "einstein-bros-bagels-frozen-drinks-caramel-shake",
+          "name": "Caramel Shake",
+          "categories": [
+            "Frozen Drinks"
+          ],
+          "price": 5.19,
+          "price_cents": 519,
+          "calories": {
+            "min": 350,
+            "max": 520
+          },
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "einstein-bros-bagels-frozen-drinks-strawberry-banana-smoothie-579",
+          "name": "Strawberry Banana Smoothie",
+          "categories": [
+            "Frozen Drinks"
+          ],
+          "price": 5.79,
+          "price_cents": 579,
+          "calories": {
+            "min": 390,
+            "max": 400
+          },
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "einstein-bros-bagels-fresh-baked-bagels-bagel",
+          "name": "Bagel",
+          "categories": [
+            "Fresh-Baked Bagels"
+          ],
+          "price": 2.39,
+          "price_cents": 239,
+          "calories": {
+            "min": 260,
+            "max": 470
+          },
+          "description": "Classic 270-300 Cal",
+          "description_truncated": false
+        },
+        {
+          "id": "einstein-bros-bagels-fresh-baked-bagels-half-dozen-box",
+          "name": "Half Dozen Box",
+          "categories": [
+            "Fresh-Baked Bagels"
+          ],
+          "price": 12.59,
+          "price_cents": 1259,
+          "calories": null,
+          "description": "6 bagels & 1 shmear tub. specify quantities of each bagel flavor in the comments box.",
+          "description_truncated": false
+        },
+        {
+          "id": "einstein-bros-bagels-egg-sandwiches-applewood-bacon-cheddar-egg-sandwich",
+          "name": "Applewood Bacon & Cheddar Egg Sandwich",
+          "categories": [
+            "Egg Sandwiches"
+          ],
+          "price": 6.29,
+          "price_cents": 629,
+          "calories": {
+            "min": 770,
+            "max": 770
+          },
+          "description": "On a Plain Bagel. 470 Cal",
+          "description_truncated": false
+        },
+        {
+          "id": "einstein-bros-bagels-egg-sandwiches-avocado-toast",
+          "name": "Avocado Toast",
+          "categories": [
+            "Egg Sandwiches"
+          ],
+          "price": 4.99,
+          "price_cents": 499,
+          "calories": null,
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "einstein-bros-bagels-egg-sandwiches-turkey-sausage-cheddar-egg-sandwich",
+          "name": "Turkey-Sausage & Cheddar Egg Sandwich",
+          "categories": [
+            "Egg Sandwiches"
+          ],
+          "price": 6.29,
+          "price_cents": 629,
+          "calories": {
+            "min": 660,
+            "max": 660
+          },
+          "description": "On a Plain Bagel. 490 Cal",
+          "description_truncated": false
+        },
+        {
+          "id": "einstein-bros-bagels-egg-sandwiches-ham-swiss-egg-sandwich",
+          "name": "Ham & Swiss Egg Sandwich",
+          "categories": [
+            "Egg Sandwiches"
+          ],
+          "price": 6.29,
+          "price_cents": 629,
+          "calories": {
+            "min": 660,
+            "max": 660
+          },
+          "description": "On a Plain Bagel. 470 Cal",
+          "description_truncated": false
+        },
+        {
+          "id": "einstein-bros-bagels-egg-sandwiches-egg-cheddar-sandwich",
+          "name": "Egg & Cheddar Sandwich",
+          "categories": [
+            "Egg Sandwiches"
+          ],
+          "price": 5.89,
+          "price_cents": 589,
+          "calories": {
+            "min": 470,
+            "max": 470
+          },
+          "description": "On a Plain Bagel. 420 Cal",
+          "description_truncated": false
+        },
+        {
+          "id": "einstein-bros-bagels-egg-sandwiches-all-nighter",
+          "name": "All Nighter",
+          "categories": [
+            "Egg Sandwiches"
+          ],
+          "price": 7.99,
+          "price_cents": 799,
+          "calories": {
+            "min": 430,
+            "max": 430
+          },
+          "description": "870",
+          "description_truncated": false
+        },
+        {
+          "id": "einstein-bros-bagels-egg-sandwiches-farmhouse",
+          "name": "Farmhouse",
+          "categories": [
+            "Egg Sandwiches"
+          ],
+          "price": 7.39,
+          "price_cents": 739,
+          "calories": {
+            "min": 650,
+            "max": 650
+          },
+          "description": "Cage-free eggs with bacon, ham, cheddar cheese and cream cheese shmear on a freshly baked cheesy Hash Brown Gourme…",
+          "description_truncated": true
+        },
+        {
+          "id": "einstein-bros-bagels-egg-sandwiches-texas-brisket-egg-sandwich",
+          "name": "Texas Brisket Egg Sandwich",
+          "categories": [
+            "Egg Sandwiches"
+          ],
+          "price": 8.39,
+          "price_cents": 839,
+          "calories": null,
+          "description": "Cage-free eggs with smoked beef brisket, cheddar cheese and smoky chipotle aioli on a fresh-baked Cheddar Jalapeno Gourmet…",
+          "description_truncated": true
+        },
+        {
+          "id": "einstein-bros-bagels-egg-sandwiches-garden-avocado-egg-sandwich",
+          "name": "Garden Avocado Egg Sandwich",
+          "categories": [
+            "Egg Sandwiches"
+          ],
+          "price": 6.89,
+          "price_cents": 689,
+          "calories": {
+            "min": 530,
+            "max": 530
+          },
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "einstein-bros-bagels-egg-sandwiches-bacon-avocado-tomato-egg-white",
+          "name": "Bacon, Avocado & Tomato Egg White",
+          "categories": [
+            "Egg Sandwiches"
+          ],
+          "price": 6.69,
+          "price_cents": 669,
+          "calories": {
+            "min": 410,
+            "max": 410
+          },
+          "description": "410 Cal",
+          "description_truncated": false
+        },
+        {
+          "id": "einstein-bros-bagels-egg-sandwiches-santa-fe-egg-whites",
+          "name": "Santa Fe Egg Whites",
+          "categories": [
+            "Egg Sandwiches"
+          ],
+          "price": 6.59,
+          "price_cents": 659,
+          "calories": null,
+          "description": "Turkey-sausage, salsa, jalapeno shmear, and pepper jack cheese on an Asiago Thintastic",
+          "description_truncated": false
+        },
+        {
+          "id": "einstein-bros-bagels-egg-sandwiches-big-breakfast-burrito",
+          "name": "Big Breakfast Burrito",
+          "categories": [
+            "Egg Sandwiches"
+          ],
+          "price": 8.59,
+          "price_cents": 859,
+          "calories": null,
+          "description": "2 Eggs, Bacon, Turkey Sausage, Shredded Cheese, Green Chiles, Hash Browns, Salsa, & Plain Schmear in a Flour Tortilla",
+          "description_truncated": false
+        },
+        {
+          "id": "einstein-bros-bagels-signature-sandwiches-nova-lox-signature-sandwich",
+          "name": "Nova Lox Signature Sandwich",
+          "categories": [
+            "Signature Sandwiches"
+          ],
+          "price": 9.19,
+          "price_cents": 919,
+          "calories": {
+            "min": 480,
+            "max": 480
+          },
+          "description": "On a Plain Bagel. 500 Cal",
+          "description_truncated": false
+        },
+        {
+          "id": "einstein-bros-bagels-signature-sandwiches-turkey-b-a-t-signature-sandwich",
+          "name": "Turkey B.A.T Signature Sandwich",
+          "categories": [
+            "Signature Sandwiches"
+          ],
+          "price": 8.89,
+          "price_cents": 889,
+          "calories": {
+            "min": 660,
+            "max": 660
+          },
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "einstein-bros-bagels-signature-sandwiches-tasty-turkey-signature-sandwich",
+          "name": "Tasty Turkey Signature Sandwich",
+          "categories": [
+            "Signature Sandwiches"
+          ],
+          "price": 8.69,
+          "price_cents": 869,
+          "calories": {
+            "min": 510,
+            "max": 510
+          },
+          "description": "On an Asiago Bagel. 510 Cal",
+          "description_truncated": false
+        },
+        {
+          "id": "einstein-bros-bagels-signature-sandwiches-avocado-veg-out-signature-sandwich",
+          "name": "Avocado Veg Out Signature Sandwich",
+          "categories": [
+            "Signature Sandwiches"
+          ],
+          "price": 7.89,
+          "price_cents": 789,
+          "calories": {
+            "min": 460,
+            "max": 460
+          },
+          "description": "On a Sesame Seed Bagel dressed up for lunch with avocado and Garden Veggie Shmear, tomato, lettuce, cucumbers and r…",
+          "description_truncated": true
+        },
+        {
+          "id": "einstein-bros-bagels-deli-sandwiches-turkey-cheddar-deli-select-sandwich",
+          "name": "Turkey & Cheddar Deli Select Sandwich",
+          "categories": [
+            "Deli Sandwiches"
+          ],
+          "price": 7.99,
+          "price_cents": 799,
+          "calories": {
+            "min": 660,
+            "max": 660
+          },
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "einstein-bros-bagels-deli-sandwiches-ham-swiss-deli-select-sandwich",
+          "name": "Ham & Swiss Deli Select Sandwich",
+          "categories": [
+            "Deli Sandwiches"
+          ],
+          "price": 7.99,
+          "price_cents": 799,
+          "calories": {
+            "min": 660,
+            "max": 660
+          },
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "einstein-bros-bagels-hot-sandwiches-albuquerque-turkey",
+          "name": "Albuquerque Turkey",
+          "categories": [
+            "Hot Sandwiches"
+          ],
+          "price": 8.49,
+          "price_cents": 849,
+          "calories": {
+            "min": 740,
+            "max": 740
+          },
+          "description": "on a Six Cheese Gourmet Bagel 680 Cal",
+          "description_truncated": false
+        },
+        {
+          "id": "einstein-bros-bagels-hot-sandwiches-pizza-bagel",
+          "name": "Pizza Bagel",
+          "categories": [
+            "Hot Sandwiches"
+          ],
+          "price": 6.59,
+          "price_cents": 659,
+          "calories": {
+            "min": 440,
+            "max": 530
+          },
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "einstein-bros-bagels-hot-sandwiches-pepperoni-chicken",
+          "name": "Pepperoni Chicken",
+          "categories": [
+            "Hot Sandwiches"
+          ],
+          "price": 8.49,
+          "price_cents": 849,
+          "calories": {
+            "min": 600,
+            "max": 600
+          },
+          "description": "On Toasted Ciabatta. 680 Cal",
+          "description_truncated": false
+        },
+        {
+          "id": "einstein-bros-bagels-hot-sandwiches-spicy-chicken",
+          "name": "Spicy Chicken",
+          "categories": [
+            "Hot Sandwiches"
+          ],
+          "price": 8.49,
+          "price_cents": 849,
+          "calories": {
+            "min": 600,
+            "max": 600
+          },
+          "description": "on Toasted Ciabatta. 620 Cal",
+          "description_truncated": false
+        },
+        {
+          "id": "einstein-bros-bagels-hot-sandwiches-cheesy-veggie-melt",
+          "name": "Cheesy Veggie Melt",
+          "categories": [
+            "Hot Sandwiches"
+          ],
+          "price": 7.39,
+          "price_cents": 739,
+          "calories": {
+            "min": 510,
+            "max": 510
+          },
+          "description": "on Toasted Ciabatta. 610 Cal",
+          "description_truncated": false
+        },
+        {
+          "id": "einstein-bros-bagels-salads-sides-caesar-salad",
+          "name": "Caesar Salad",
+          "categories": [
+            "Salads &Sides"
+          ],
+          "price": 6.79,
+          "price_cents": 679,
+          "calories": null,
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "einstein-bros-bagels-salads-sides-chicken-caesar-salad",
+          "name": "Chicken Caesar Salad",
+          "categories": [
+            "Salads &Sides"
+          ],
+          "price": 7.79,
+          "price_cents": 779,
+          "calories": {
+            "min": 340,
+            "max": 340
+          },
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "einstein-bros-bagels-salads-sides-chicken-caesar-wrap",
+          "name": "Chicken Caesar Wrap",
+          "categories": [
+            "Salads &Sides"
+          ],
+          "price": 8.19,
+          "price_cents": 819,
+          "calories": null,
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "einstein-bros-bagels-sides-snacks-fresh-fruit-cup-16oz",
+          "name": "Fresh Fruit Cup 16oz",
+          "categories": [
+            "Sides & Snacks"
+          ],
+          "price": 4.29,
+          "price_cents": 429,
+          "calories": {
+            "min": 120,
+            "max": 120
+          },
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "einstein-bros-bagels-sides-snacks-yogurt-parfait",
+          "name": "Yogurt Parfait",
+          "categories": [
+            "Sides & Snacks"
+          ],
+          "price": 4.09,
+          "price_cents": 409,
+          "calories": {
+            "min": 270,
+            "max": 270
+          },
+          "description": "yogurt with strawberries and blueberries",
+          "description_truncated": false
+        },
+        {
+          "id": "einstein-bros-bagels-sides-snacks-berries-cream-cup",
+          "name": "Berries & Cream Cup",
+          "categories": [
+            "Sides & Snacks"
+          ],
+          "price": 4.09,
+          "price_cents": 409,
+          "calories": null,
+          "description": "Strawberries with Strawberry Shmear and Chocolate Sauce",
+          "description_truncated": false
+        },
+        {
+          "id": "einstein-bros-bagels-sides-snacks-sea-salt-kettle-chips",
+          "name": "Sea Salt Kettle Chips",
+          "categories": [
+            "Sides & Snacks"
+          ],
+          "price": 1.79,
+          "price_cents": 179,
+          "calories": {
+            "min": 180,
+            "max": 180
+          },
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "einstein-bros-bagels-sides-snacks-twice-baked-hash-brown",
+          "name": "Twice baked Hash Brown",
+          "categories": [
+            "Sides & Snacks"
+          ],
+          "price": 1.99,
+          "price_cents": 199,
+          "calories": null,
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "einstein-bros-bagels-sides-snacks-tub-of-cream-cheese",
+          "name": "Tub of Cream Cheese",
+          "categories": [
+            "Sides & Snacks"
+          ],
+          "price": 4.99,
+          "price_cents": 499,
+          "calories": null,
+          "description": "6 oz",
+          "description_truncated": false
+        },
+        {
+          "id": "einstein-bros-bagels-desserts-muffin",
+          "name": "Muffin",
+          "categories": [
+            "Desserts"
+          ],
+          "price": 2.99,
+          "price_cents": 299,
+          "calories": {
+            "min": 510,
+            "max": 510
+          },
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "einstein-bros-bagels-desserts-cookie",
+          "name": "Cookie",
+          "categories": [
+            "Desserts"
+          ],
+          "price": 2.69,
+          "price_cents": 269,
+          "calories": {
+            "min": 390,
+            "max": 470
+          },
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "einstein-bros-bagels-desserts-mini-cookies",
+          "name": "Mini cookies",
+          "categories": [
+            "Desserts"
+          ],
+          "price": 3.19,
+          "price_cents": 319,
+          "calories": null,
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "einstein-bros-bagels-desserts-cinnamon-roll",
+          "name": "Cinnamon Roll",
+          "categories": [
+            "Desserts"
+          ],
+          "price": 4.59,
+          "price_cents": 459,
+          "calories": null,
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "einstein-bros-bagels-desserts-strawberry-cream-strudel",
+          "name": "Strawberry Cream Strudel",
+          "categories": [
+            "Desserts"
+          ],
+          "price": 2.99,
+          "price_cents": 299,
+          "calories": null,
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "einstein-bros-bagels-desserts-egg-sugar-cookie",
+          "name": "Egg Sugar Cookie",
+          "categories": [
+            "Desserts"
+          ],
+          "price": 3.19,
+          "price_cents": 319,
+          "calories": null,
+          "description": "Egg Sugar Cookie",
+          "description_truncated": false
+        },
+        {
+          "id": "einstein-bros-bagels-desserts-fruity-cereal-pop",
+          "name": "Fruity Cereal Pop",
+          "categories": [
+            "Desserts"
+          ],
+          "price": 1.0,
+          "price_cents": 100,
+          "calories": null,
+          "description": "Fruity Cereal Pop",
+          "description_truncated": false
+        },
+        {
+          "id": "einstein-bros-bagels-grab-go-pureleaf-tea",
+          "name": "PureLeaf Tea",
+          "categories": [
+            "Grab & Go"
+          ],
+          "price": 2.69,
+          "price_cents": 269,
+          "calories": null,
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "einstein-bros-bagels-grab-go-gatorade",
+          "name": "Gatorade",
+          "categories": [
+            "Grab & Go"
+          ],
+          "price": 2.89,
+          "price_cents": 289,
+          "calories": null,
+          "description": "20 oz",
+          "description_truncated": false
+        },
+        {
+          "id": "einstein-bros-bagels-grab-go-chocolate-milk-chug",
+          "name": "Chocolate Milk Chug",
+          "categories": [
+            "Grab & Go"
+          ],
+          "price": 2.29,
+          "price_cents": 229,
+          "calories": null,
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "einstein-bros-bagels-grab-go-bottled-water",
+          "name": "Bottled Water",
+          "categories": [
+            "Grab & Go"
+          ],
+          "price": 2.49,
+          "price_cents": 249,
+          "calories": null,
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "einstein-bros-bagels-grab-go-celsius-12oz",
+          "name": "Celsius 12oz",
+          "categories": [
+            "Grab & Go"
+          ],
+          "price": 3.49,
+          "price_cents": 349,
+          "calories": {
+            "min": 200,
+            "max": 270
+          },
+          "description": "This item is in our Grab & Go cooler.",
+          "description_truncated": false
+        },
+        {
+          "id": "einstein-bros-bagels-grab-go-bottled-soda",
+          "name": "Bottled Soda",
+          "categories": [
+            "Grab & Go"
+          ],
+          "price": 2.69,
+          "price_cents": 269,
+          "calories": null,
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "einstein-bros-bagels-grab-go-simply-juice",
+          "name": "Simply Juice",
+          "categories": [
+            "Grab & Go"
+          ],
+          "price": 3.29,
+          "price_cents": 329,
+          "calories": null,
+          "description": "Apple or Cranberry",
+          "description_truncated": false
+        }
+      ],
+      "notes": [
+        "Prices are displayed menu prices, not checkout totals. Availability was not inspected.",
+        "Null calories, descriptions, or prices were not displayed or could not be read. Descriptions ending in an ellipsis were truncated on-screen.",
+        "IDs are locally generated for FlexShare, not Grubhub item IDs.",
+        "Two Strawberry Banana Smoothie entries are retained separately because their displayed prices and calories differ. Calorie fields follow the standalone calorie labels even when descriptions show different values."
+      ]
+    },
+    {
+      "restaurant": {
+        "name": "Panda Express",
+        "address": "2100 South Floyd st. W206",
+        "currency": "USD"
+      },
+      "source": {
+        "type": "screen_recording",
+        "filename": "ScreenRecording_12-19-2026 18-32-07_1.mp4",
+        "date": "2026-12-19"
+      },
+      "categories": [
+        "Appetizers",
+        "Create Your Plate",
+        "A La Carte Sides",
+        "A La Carte Entrees"
+      ],
+      "item_count": 21,
+      "items": [
+        {
+          "id": "panda-express-appetizers-chicken-egg-roll",
+          "name": "Chicken Egg Roll",
+          "categories": [
+            "Appetizers"
+          ],
+          "price": 2.1,
+          "price_cents": 210,
+          "calories": {
+            "min": 200,
+            "max": 200
+          },
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "panda-express-appetizers-veggie-spring-roll",
+          "name": "Veggie Spring Roll",
+          "categories": [
+            "Appetizers"
+          ],
+          "price": 2.1,
+          "price_cents": 210,
+          "calories": {
+            "min": 190,
+            "max": 190
+          },
+          "description": "2 pcs",
+          "description_truncated": false
+        },
+        {
+          "id": "panda-express-appetizers-cream-cheese-rangoon",
+          "name": "Cream Cheese Rangoon",
+          "categories": [
+            "Appetizers"
+          ],
+          "price": 2.1,
+          "price_cents": 210,
+          "calories": {
+            "min": 190,
+            "max": 190
+          },
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "panda-express-create-your-plate-bowl",
+          "name": "Bowl",
+          "categories": [
+            "Create Your Plate"
+          ],
+          "price": 8.6,
+          "price_cents": 860,
+          "calories": null,
+          "description": "Any one side & one entree.",
+          "description_truncated": false
+        },
+        {
+          "id": "panda-express-create-your-plate-2-entrees-1-side",
+          "name": "2 Entrees & 1 Side",
+          "categories": [
+            "Create Your Plate"
+          ],
+          "price": 10.5,
+          "price_cents": 1050,
+          "calories": null,
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "panda-express-create-your-plate-3-entrees-1-side",
+          "name": "3 Entrees & 1 Side",
+          "categories": [
+            "Create Your Plate"
+          ],
+          "price": 12.5,
+          "price_cents": 1250,
+          "calories": null,
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "panda-express-a-la-carte-sides-chow-mein",
+          "name": "Chow Mein",
+          "categories": [
+            "A La Carte Sides"
+          ],
+          "price": 4.6,
+          "price_cents": 460,
+          "calories": {
+            "min": 280,
+            "max": 510
+          },
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "panda-express-a-la-carte-sides-fried-rice",
+          "name": "Fried Rice",
+          "categories": [
+            "A La Carte Sides"
+          ],
+          "price": 4.6,
+          "price_cents": 460,
+          "calories": {
+            "min": 350,
+            "max": 520
+          },
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "panda-express-a-la-carte-sides-white-rice",
+          "name": "White Rice",
+          "categories": [
+            "A La Carte Sides"
+          ],
+          "price": 4.6,
+          "price_cents": 460,
+          "calories": {
+            "min": 240,
+            "max": 380
+          },
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "panda-express-a-la-carte-sides-mixed-veggies",
+          "name": "Mixed Veggies",
+          "categories": [
+            "A La Carte Sides"
+          ],
+          "price": 4.6,
+          "price_cents": 460,
+          "calories": {
+            "min": 70,
+            "max": 80
+          },
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "panda-express-a-la-carte-entrees-cantonese-bbq-brisket",
+          "name": "Cantonese BBQ Brisket",
+          "categories": [
+            "A La Carte Entrees"
+          ],
+          "price": 7.9,
+          "price_cents": 790,
+          "calories": null,
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "panda-express-a-la-carte-entrees-honey-walnut-shrimp",
+          "name": "Honey Walnut Shrimp",
+          "categories": [
+            "A La Carte Entrees"
+          ],
+          "price": 7.9,
+          "price_cents": 790,
+          "calories": {
+            "min": 260,
+            "max": 360
+          },
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "panda-express-a-la-carte-entrees-orange-chicken",
+          "name": "Orange Chicken",
+          "categories": [
+            "A La Carte Entrees"
+          ],
+          "price": 5.4,
+          "price_cents": 540,
+          "calories": {
+            "min": 260,
+            "max": 380
+          },
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "panda-express-a-la-carte-entrees-string-bean-chicken-breast",
+          "name": "String Bean Chicken Breast",
+          "categories": [
+            "A La Carte Entrees"
+          ],
+          "price": 5.4,
+          "price_cents": 540,
+          "calories": {
+            "min": 140,
+            "max": 190
+          },
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "panda-express-a-la-carte-entrees-kung-pao-chicken",
+          "name": "Kung Pao Chicken",
+          "categories": [
+            "A La Carte Entrees"
+          ],
+          "price": 5.4,
+          "price_cents": 540,
+          "calories": {
+            "min": 200,
+            "max": 290
+          },
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "panda-express-a-la-carte-entrees-mushroom-chicken",
+          "name": "Mushroom Chicken",
+          "categories": [
+            "A La Carte Entrees"
+          ],
+          "price": 5.4,
+          "price_cents": 540,
+          "calories": {
+            "min": 130,
+            "max": 170
+          },
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "panda-express-a-la-carte-entrees-beijing-beef",
+          "name": "Beijing Beef",
+          "categories": [
+            "A La Carte Entrees"
+          ],
+          "price": 5.4,
+          "price_cents": 540,
+          "calories": {
+            "min": 350,
+            "max": 470
+          },
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "panda-express-a-la-carte-entrees-broccoli-beef",
+          "name": "Broccoli Beef",
+          "categories": [
+            "A La Carte Entrees"
+          ],
+          "price": 5.4,
+          "price_cents": 540,
+          "calories": {
+            "min": 110,
+            "max": 150
+          },
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "panda-express-a-la-carte-entrees-grilled-teriyaki-chicken",
+          "name": "Grilled Teriyaki Chicken",
+          "categories": [
+            "A La Carte Entrees"
+          ],
+          "price": 5.4,
+          "price_cents": 540,
+          "calories": {
+            "min": 180,
+            "max": 300
+          },
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "panda-express-a-la-carte-entrees-black-pepper-steak",
+          "name": "Black Pepper Steak",
+          "categories": [
+            "A La Carte Entrees"
+          ],
+          "price": 7.9,
+          "price_cents": 790,
+          "calories": {
+            "min": 200,
+            "max": 280
+          },
+          "description": "We are out of stock",
+          "description_truncated": false
+        },
+        {
+          "id": "panda-express-a-la-carte-entrees-eggplant-tofu",
+          "name": "Eggplant Tofu",
+          "categories": [
+            "A La Carte Entrees"
+          ],
+          "price": 5.4,
+          "price_cents": 540,
+          "calories": {
+            "min": 250,
+            "max": 340
+          },
+          "description": null,
+          "description_truncated": false
+        }
+      ],
+      "notes": [
+        "Prices are displayed menu prices, not checkout totals. Availability was not inspected.",
+        "Null calories, descriptions, or prices were not displayed or could not be read. Descriptions ending in an ellipsis were truncated on-screen.",
+        "IDs are locally generated for FlexShare, not Grubhub item IDs.",
+        "Black Pepper Steak was marked out of stock in the recording. The Flex Point/Credit Card menu was shown, not the alternative Meal Swipe menu."
+      ]
+    },
+    {
+      "restaurant": {
+        "name": "Marketplace - Prime Grill",
+        "address": "2100 South Floyd Street",
+        "currency": "USD"
+      },
+      "source": {
+        "type": "screen_recording",
+        "filename": "ScreenRecording_12-19-2026 18-32-07_1.mp4",
+        "date": "2026-12-19"
+      },
+      "categories": [
+        "Prime Grill Entrees",
+        "Sides"
+      ],
+      "item_count": 10,
+      "items": [
+        {
+          "id": "marketplace-prime-grill-prime-grill-entrees-traditional-cheesesteak",
+          "name": "Traditional Cheesesteak",
+          "categories": [
+            "Prime Grill Entrees"
+          ],
+          "price": 11.29,
+          "price_cents": 1129,
+          "calories": null,
+          "description": "Hoagie Roll filled with philly steak, grilled onions and peppers topped with american cheese and cheddar cheese sauce",
+          "description_truncated": false
+        },
+        {
+          "id": "marketplace-prime-grill-prime-grill-entrees-spicy-cheesesteak",
+          "name": "Spicy Cheesesteak",
+          "categories": [
+            "Prime Grill Entrees"
+          ],
+          "price": 11.29,
+          "price_cents": 1129,
+          "calories": null,
+          "description": "Hoagie Roll filled with philly steak, grilled onions and peppers, pickled banana peppers, jalapenos, topped with american…",
+          "description_truncated": true
+        },
+        {
+          "id": "marketplace-prime-grill-prime-grill-entrees-chicken-cheesesteak",
+          "name": "Chicken Cheesesteak",
+          "categories": [
+            "Prime Grill Entrees"
+          ],
+          "price": 11.29,
+          "price_cents": 1129,
+          "calories": null,
+          "description": "Hoagie Roll filled with sauted chicken, grilled onions and peppers topped with american cheese and cheddar cheese sau…",
+          "description_truncated": true
+        },
+        {
+          "id": "marketplace-prime-grill-prime-grill-entrees-mushroom-cheesesteak",
+          "name": "Mushroom \"Cheesesteak\"",
+          "categories": [
+            "Prime Grill Entrees"
+          ],
+          "price": 12.39,
+          "price_cents": 1239,
+          "calories": null,
+          "description": "Hoagie roll filled with sauteed portobello mushroom, pickled banana peppers, grilled onions and peppers, sliced provolone, and…",
+          "description_truncated": true
+        },
+        {
+          "id": "marketplace-prime-grill-prime-grill-entrees-buffalo-cauliflower-wings",
+          "name": "Buffalo Cauliflower \"Wings\"",
+          "categories": [
+            "Prime Grill Entrees"
+          ],
+          "price": 5.09,
+          "price_cents": 509,
+          "calories": null,
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "marketplace-prime-grill-sides-tater-tots",
+          "name": "Tater tots",
+          "categories": [
+            "Sides"
+          ],
+          "price": 2.09,
+          "price_cents": 209,
+          "calories": null,
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "marketplace-prime-grill-sides-onion-rings",
+          "name": "Onion rings",
+          "categories": [
+            "Sides"
+          ],
+          "price": 3.69,
+          "price_cents": 369,
+          "calories": null,
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "marketplace-prime-grill-sides-fried-mac-cheese-bites",
+          "name": "Fried mac & cheese bites",
+          "categories": [
+            "Sides"
+          ],
+          "price": 4.69,
+          "price_cents": 469,
+          "calories": null,
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "marketplace-prime-grill-sides-jalapeno-poppers",
+          "name": "Jalapeno poppers",
+          "categories": [
+            "Sides"
+          ],
+          "price": 4.09,
+          "price_cents": 409,
+          "calories": null,
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "marketplace-prime-grill-sides-beverage",
+          "name": "Beverage",
+          "categories": [
+            "Sides"
+          ],
+          "price": 2.69,
+          "price_cents": 269,
+          "calories": null,
+          "description": "20 oz Fountain Beverage",
+          "description_truncated": false
+        }
+      ],
+      "notes": [
+        "Prices are displayed menu prices, not checkout totals. Availability was not inspected.",
+        "Null calories, descriptions, or prices were not displayed or could not be read. Descriptions ending in an ellipsis were truncated on-screen.",
+        "IDs are locally generated for FlexShare, not Grubhub item IDs."
+      ]
+    },
+    {
+      "restaurant": {
+        "name": "Global Eats",
+        "address": "2100 South Floyd Street",
+        "currency": "USD"
+      },
+      "source": {
+        "type": "screen_recording",
+        "filename": "ScreenRecording_12-19-2026 18-32-07_1.mp4",
+        "date": "2026-12-19"
+      },
+      "categories": [
+        "Entrees",
+        "Sides"
+      ],
+      "item_count": 12,
+      "items": [
+        {
+          "id": "global-eats-entrees-byo-burrito-bowl",
+          "name": "BYO Burrito Bowl",
+          "categories": [
+            "Entrees"
+          ],
+          "price": 9.29,
+          "price_cents": 929,
+          "calories": null,
+          "description": null,
+          "description_truncated": false,
+          "modifier_groups": [
+            {
+              "name": "Proteins",
+              "required": true,
+              "min_selections": 1,
+              "max_selections": 1,
+              "options": [
+                {
+                  "name": "Barbacoa",
+                  "additional_price": 5.69,
+                  "additional_price_cents": 569
+                },
+                {
+                  "name": "Chicken Tinga",
+                  "additional_price": 3.09,
+                  "additional_price_cents": 309
+                },
+                {
+                  "name": "Seasoned Taco Beef",
+                  "additional_price": 3.09,
+                  "additional_price_cents": 309
+                },
+                {
+                  "name": "No meat",
+                  "additional_price": 0.0,
+                  "additional_price_cents": 0
+                }
+              ]
+            },
+            {
+              "name": "Toppings",
+              "required": false,
+              "min_selections": 0,
+              "max_selections": null,
+              "options": [
+                {
+                  "name": "Shredded Lettuce",
+                  "additional_price": 0.0,
+                  "additional_price_cents": 0
+                },
+                {
+                  "name": "Charro Beans",
+                  "additional_price": 0.0,
+                  "additional_price_cents": 0
+                },
+                {
+                  "name": "Cilantro Lime Rice",
+                  "additional_price": 0.0,
+                  "additional_price_cents": 0
+                },
+                {
+                  "name": "Cilantro",
+                  "additional_price": 0.0,
+                  "additional_price_cents": 0
+                },
+                {
+                  "name": "Diced Onions",
+                  "additional_price": 0.0,
+                  "additional_price_cents": 0
+                },
+                {
+                  "name": "White Queso",
+                  "additional_price": 0.0,
+                  "additional_price_cents": 0
+                },
+                {
+                  "name": "Pico De Gallo",
+                  "additional_price": 0.0,
+                  "additional_price_cents": 0
+                },
+                {
+                  "name": "Sour Cream",
+                  "additional_price": 0.0,
+                  "additional_price_cents": 0
+                },
+                {
+                  "name": "Pickled Jalapeno",
+                  "additional_price": 0.0,
+                  "additional_price_cents": 0
+                },
+                {
+                  "name": "Guacamole",
+                  "additional_price": 0.0,
+                  "additional_price_cents": 0
+                },
+                {
+                  "name": "Shredded Cheddar Jack",
+                  "additional_price": 0.0,
+                  "additional_price_cents": 0
+                },
+                {
+                  "name": "House Salsa",
+                  "additional_price": 0.0,
+                  "additional_price_cents": 0
+                },
+                {
+                  "name": "Tomatoes",
+                  "additional_price": 0.0,
+                  "additional_price_cents": 0
+                }
+              ]
+            },
+            {
+              "name": "Add-ons",
+              "required": false,
+              "min_selections": 0,
+              "max_selections": null,
+              "options": [
+                {
+                  "name": "Extra Protein",
+                  "additional_price": 1.99,
+                  "additional_price_cents": 199
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "global-eats-entrees-nachos",
+          "name": "Nachos",
+          "categories": [
+            "Entrees"
+          ],
+          "price": 9.29,
+          "price_cents": 929,
+          "calories": null,
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "global-eats-entrees-tacos",
+          "name": "Tacos",
+          "categories": [
+            "Entrees"
+          ],
+          "price": 9.29,
+          "price_cents": 929,
+          "calories": null,
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "global-eats-entrees-baked-potato",
+          "name": "Baked Potato",
+          "categories": [
+            "Entrees"
+          ],
+          "price": 4.59,
+          "price_cents": 459,
+          "calories": null,
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "global-eats-sides-beans-rice",
+          "name": "Beans & Rice",
+          "categories": [
+            "Sides"
+          ],
+          "price": 5.15,
+          "price_cents": 515,
+          "calories": null,
+          "description": "Charro beans and cilantro lime rice.",
+          "description_truncated": false
+        },
+        {
+          "id": "global-eats-sides-charro-beans",
+          "name": "Charro Beans",
+          "categories": [
+            "Sides"
+          ],
+          "price": 3.09,
+          "price_cents": 309,
+          "calories": null,
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "global-eats-sides-cilantro-lime-rice",
+          "name": "Cilantro Lime Rice",
+          "categories": [
+            "Sides"
+          ],
+          "price": 3.09,
+          "price_cents": 309,
+          "calories": null,
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "global-eats-sides-chips-salsa",
+          "name": "Chips & Salsa",
+          "categories": [
+            "Sides"
+          ],
+          "price": 3.09,
+          "price_cents": 309,
+          "calories": null,
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "global-eats-sides-chips-queso",
+          "name": "Chips & Queso",
+          "categories": [
+            "Sides"
+          ],
+          "price": 4.09,
+          "price_cents": 409,
+          "calories": null,
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "global-eats-sides-chips-guacamole",
+          "name": "Chips & Guacamole",
+          "categories": [
+            "Sides"
+          ],
+          "price": 5.19,
+          "price_cents": 519,
+          "calories": null,
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "global-eats-sides-guacamole",
+          "name": "Guacamole",
+          "categories": [
+            "Sides"
+          ],
+          "price": 4.09,
+          "price_cents": 409,
+          "calories": null,
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "global-eats-sides-fountain-drinks",
+          "name": "Fountain Drinks",
+          "categories": [
+            "Sides"
+          ],
+          "price": 2.69,
+          "price_cents": 269,
+          "calories": null,
+          "description": "20 oz fountain beverage.",
+          "description_truncated": false
+        }
+      ],
+      "notes": [
+        "Prices are displayed menu prices, not checkout totals. Availability was not inspected.",
+        "Null calories, descriptions, or prices were not displayed or could not be read. Descriptions ending in an ellipsis were truncated on-screen.",
+        "IDs are locally generated for FlexShare, not Grubhub item IDs.",
+        "Burrito Bowl modifier groups were opened in the recording. Options with no displayed surcharge are encoded as zero additional price. Other item modifier groups were not inspected."
+      ]
+    },
+    {
+      "restaurant": {
+        "name": "Zen Sushi",
+        "address": "2100 South Floyd Street",
+        "currency": "USD"
+      },
+      "source": {
+        "type": "screen_recording",
+        "filename": "ScreenRecording_12-19-2026 18-32-07_1.mp4",
+        "date": "2026-12-19"
+      },
+      "categories": [
+        "Deep-Fried Sushi Rolls",
+        "Sushi Maki",
+        "Poke Bowls",
+        "Milk Bubble Tea",
+        "Sides & Sauces",
+        "Beverages"
+      ],
+      "item_count": 48,
+      "items": [
+        {
+          "id": "zen-sushi-deep-fried-sushi-rolls-morning-roll",
+          "name": "Morning Roll",
+          "categories": [
+            "Deep-Fried Sushi Rolls"
+          ],
+          "price": 11.99,
+          "price_cents": 1199,
+          "calories": null,
+          "description": "Salmon, cream cheese, avocado, eel sauce, spicy mayo sauce, Thai sweet chili sauce",
+          "description_truncated": false
+        },
+        {
+          "id": "zen-sushi-deep-fried-sushi-rolls-crispy-roll",
+          "name": "Crispy Roll",
+          "categories": [
+            "Deep-Fried Sushi Rolls"
+          ],
+          "price": 10.99,
+          "price_cents": 1099,
+          "calories": null,
+          "description": "Crab, cream cheese, eel sauce, spicy mayo, Thai sweet chili sauce",
+          "description_truncated": false
+        },
+        {
+          "id": "zen-sushi-sushi-maki-tiger-shrimp-maki",
+          "name": "Tiger Shrimp Maki",
+          "categories": [
+            "Sushi Maki"
+          ],
+          "price": 11.99,
+          "price_cents": 1199,
+          "calories": {
+            "min": 500,
+            "max": 500
+          },
+          "description": "spicy shrimp, krab, avocado, cucumber, spicy mayo, eel sauce",
+          "description_truncated": false
+        },
+        {
+          "id": "zen-sushi-sushi-maki-yum-yum-classic-maki",
+          "name": "Yum Yum Classic Maki",
+          "categories": [
+            "Sushi Maki"
+          ],
+          "price": 10.99,
+          "price_cents": 1099,
+          "calories": {
+            "min": 350,
+            "max": 350
+          },
+          "description": "Krab, Avocado, Cucumber, Spicy Mayo, Yum Yum sauce",
+          "description_truncated": false
+        },
+        {
+          "id": "zen-sushi-sushi-maki-alaska-maki",
+          "name": "Alaska Maki",
+          "categories": [
+            "Sushi Maki"
+          ],
+          "price": 8.99,
+          "price_cents": 899,
+          "calories": {
+            "min": 437,
+            "max": 437
+          },
+          "description": "salmon, avocado, crab, yum yum sauce",
+          "description_truncated": false
+        },
+        {
+          "id": "zen-sushi-sushi-maki-vegetable-maki",
+          "name": "Vegetable Maki",
+          "categories": [
+            "Sushi Maki"
+          ],
+          "price": 6.99,
+          "price_cents": 699,
+          "calories": {
+            "min": 317,
+            "max": 317
+          },
+          "description": "Avocado, cucumber",
+          "description_truncated": false
+        },
+        {
+          "id": "zen-sushi-sushi-maki-california-maki",
+          "name": "California Maki",
+          "categories": [
+            "Sushi Maki"
+          ],
+          "price": 6.99,
+          "price_cents": 699,
+          "calories": {
+            "min": 250,
+            "max": 250
+          },
+          "description": "Krab, avocado, cucumber",
+          "description_truncated": false
+        },
+        {
+          "id": "zen-sushi-sushi-maki-spicy-krab-shrimp-maki",
+          "name": "Spicy Krab & Shrimp Maki",
+          "categories": [
+            "Sushi Maki"
+          ],
+          "price": 7.99,
+          "price_cents": 799,
+          "calories": {
+            "min": 500,
+            "max": 500
+          },
+          "description": "Cooked shrimp, krab, spicy mayo",
+          "description_truncated": false
+        },
+        {
+          "id": "zen-sushi-sushi-maki-spicy-tuna-maki",
+          "name": "Spicy Tuna Maki",
+          "categories": [
+            "Sushi Maki"
+          ],
+          "price": 7.99,
+          "price_cents": 799,
+          "calories": {
+            "min": 410,
+            "max": 410
+          },
+          "description": "Tuna, avocado, spicy mayo",
+          "description_truncated": false
+        },
+        {
+          "id": "zen-sushi-sushi-maki-spicy-salmon-maki",
+          "name": "Spicy Salmon Maki",
+          "categories": [
+            "Sushi Maki"
+          ],
+          "price": 8.99,
+          "price_cents": 899,
+          "calories": {
+            "min": 543,
+            "max": 543
+          },
+          "description": "Salmon, avocado, spicy mayo",
+          "description_truncated": false
+        },
+        {
+          "id": "zen-sushi-sushi-maki-philadelphia-maki",
+          "name": "Philadelphia Maki",
+          "categories": [
+            "Sushi Maki"
+          ],
+          "price": 8.99,
+          "price_cents": 899,
+          "calories": {
+            "min": 390,
+            "max": 390
+          },
+          "description": "Salmon, avocado, cream cheese",
+          "description_truncated": false
+        },
+        {
+          "id": "zen-sushi-sushi-maki-shrimp-tempura-maki",
+          "name": "Shrimp Tempura Maki",
+          "categories": [
+            "Sushi Maki"
+          ],
+          "price": 9.99,
+          "price_cents": 999,
+          "calories": {
+            "min": 470,
+            "max": 470
+          },
+          "description": "Tempura shrimp, cucumber, spicy mayo, unagi sauce",
+          "description_truncated": false
+        },
+        {
+          "id": "zen-sushi-sushi-maki-crunchy-maki",
+          "name": "Crunchy Maki",
+          "categories": [
+            "Sushi Maki"
+          ],
+          "price": 10.99,
+          "price_cents": 1099,
+          "calories": {
+            "min": 290,
+            "max": 290
+          },
+          "description": "Avocado, cucumber, krab, spicy mayo",
+          "description_truncated": false
+        },
+        {
+          "id": "zen-sushi-sushi-maki-rainbow-maki",
+          "name": "Rainbow Maki",
+          "categories": [
+            "Sushi Maki"
+          ],
+          "price": 11.99,
+          "price_cents": 1199,
+          "calories": {
+            "min": 290,
+            "max": 290
+          },
+          "description": "Salmon, tuna, krab, avocado, cucumber",
+          "description_truncated": false
+        },
+        {
+          "id": "zen-sushi-sushi-maki-yokai-maki",
+          "name": "Yokai Maki",
+          "categories": [
+            "Sushi Maki"
+          ],
+          "price": 13.99,
+          "price_cents": 1399,
+          "calories": null,
+          "description": "Spicy tuna, tempura shrimp, spicy krab, spicy mayo",
+          "description_truncated": false
+        },
+        {
+          "id": "zen-sushi-sushi-maki-tengu-maki",
+          "name": "Tengu Maki",
+          "categories": [
+            "Sushi Maki"
+          ],
+          "price": 11.99,
+          "price_cents": 1199,
+          "calories": {
+            "min": 510,
+            "max": 510
+          },
+          "description": "Spicy krab, tempura shrimp, cucumber, spicy mayo, unagi sauce",
+          "description_truncated": false
+        },
+        {
+          "id": "zen-sushi-sushi-maki-yuki-maki",
+          "name": "Yuki Maki",
+          "categories": [
+            "Sushi Maki"
+          ],
+          "price": 13.99,
+          "price_cents": 1399,
+          "calories": {
+            "min": 490,
+            "max": 490
+          },
+          "description": "Salmon, avocado, spicy krab & shrimp, spicy mayo",
+          "description_truncated": false
+        },
+        {
+          "id": "zen-sushi-sushi-maki-nigiri",
+          "name": "Nigiri",
+          "categories": [
+            "Sushi Maki"
+          ],
+          "price": 13.99,
+          "price_cents": 1399,
+          "calories": {
+            "min": 350,
+            "max": 350
+          },
+          "description": "3 pieces salmon, 3 pieces tuna",
+          "description_truncated": false
+        },
+        {
+          "id": "zen-sushi-poke-bowls-general-tso-s-chicken",
+          "name": "General Tso's Chicken",
+          "categories": [
+            "Poke Bowls"
+          ],
+          "price": 11.99,
+          "price_cents": 1199,
+          "calories": null,
+          "description": "General Tso's Chicken, carrot, red cabbage, sweet corn, Thai sweet chili sauce, sesame seeds",
+          "description_truncated": false
+        },
+        {
+          "id": "zen-sushi-poke-bowls-tempura-shrimp-bowl",
+          "name": "Tempura Shrimp Bowl",
+          "categories": [
+            "Poke Bowls"
+          ],
+          "price": 11.99,
+          "price_cents": 1199,
+          "calories": null,
+          "description": "Tempura shrimp, seaweed salad, red cabbage, sweet corn, yum yum sauce, eel sauce,",
+          "description_truncated": false
+        },
+        {
+          "id": "zen-sushi-poke-bowls-spicy-shrimp-bowl",
+          "name": "Spicy Shrimp Bowl",
+          "categories": [
+            "Poke Bowls"
+          ],
+          "price": 11.99,
+          "price_cents": 1199,
+          "calories": null,
+          "description": "Spicy shrimp, edamame, cucumber, mango, spicy mayo, poke sauce, sesame seeds",
+          "description_truncated": false
+        },
+        {
+          "id": "zen-sushi-poke-bowls-teriyaki-chicken-bowl",
+          "name": "Teriyaki Chicken Bowl",
+          "categories": [
+            "Poke Bowls"
+          ],
+          "price": 11.99,
+          "price_cents": 1199,
+          "calories": null,
+          "description": "Chicken, edamame, sweet corn, red cabbage, teriyaki sauce, sesame seeds",
+          "description_truncated": false
+        },
+        {
+          "id": "zen-sushi-poke-bowls-hawaiian-classic",
+          "name": "Hawaiian Classic",
+          "categories": [
+            "Poke Bowls"
+          ],
+          "price": 11.99,
+          "price_cents": 1199,
+          "calories": null,
+          "description": "Spicy tuna, pineapple, cucumber, edamame, sesame seeds, poke sauce, spicy mayo",
+          "description_truncated": false
+        },
+        {
+          "id": "zen-sushi-poke-bowls-umami-salmon",
+          "name": "Umami Salmon",
+          "categories": [
+            "Poke Bowls"
+          ],
+          "price": 11.99,
+          "price_cents": 1199,
+          "calories": null,
+          "description": "Salmon, edamame, sweet corn, cucumber, nori, spicy mayo, eel sauce",
+          "description_truncated": false
+        },
+        {
+          "id": "zen-sushi-poke-bowls-sriracha-tofu",
+          "name": "Sriracha Tofu",
+          "categories": [
+            "Poke Bowls"
+          ],
+          "price": 11.99,
+          "price_cents": 1199,
+          "calories": null,
+          "description": "Organic tofu, edamame, sweet corn, cucumber, red cabbage, eel sauce, sesame seeds, sriracha",
+          "description_truncated": false
+        },
+        {
+          "id": "zen-sushi-poke-bowls-chicken-shrimp",
+          "name": "Chicken & Shrimp",
+          "categories": [
+            "Poke Bowls"
+          ],
+          "price": 13.99,
+          "price_cents": 1399,
+          "calories": null,
+          "description": "Chicken, shrimp, seaweed salad, sweet corn, red cabbage, teriyaki, sesame seeds",
+          "description_truncated": false
+        },
+        {
+          "id": "zen-sushi-poke-bowls-salmon-tuna",
+          "name": "Salmon & Tuna",
+          "categories": [
+            "Poke Bowls"
+          ],
+          "price": 13.99,
+          "price_cents": 1399,
+          "calories": null,
+          "description": "Salmon, spicy tuna, edamame, sweet corn, cucumber, nori, spicy mayo, eel sauce",
+          "description_truncated": false
+        },
+        {
+          "id": "zen-sushi-poke-bowls-cyo-poke-bowl-1-protein",
+          "name": "CYO Poke Bowl - 1 Protein",
+          "categories": [
+            "Poke Bowls"
+          ],
+          "price": 11.99,
+          "price_cents": 1199,
+          "calories": null,
+          "description": null,
+          "description_truncated": false,
+          "modifier_groups": [
+            {
+              "name": "Base",
+              "required": true,
+              "min_selections": 1,
+              "max_selections": 1,
+              "options": [
+                {
+                  "name": "Sushi Rice",
+                  "additional_price": 0.0,
+                  "additional_price_cents": 0
+                },
+                {
+                  "name": "Lettuce",
+                  "additional_price": 0.0,
+                  "additional_price_cents": 0
+                }
+              ]
+            },
+            {
+              "name": "Protein",
+              "required": true,
+              "min_selections": 1,
+              "max_selections": 1,
+              "options": [
+                {
+                  "name": "Ahi Tuna",
+                  "additional_price": 0.0,
+                  "additional_price_cents": 0
+                },
+                {
+                  "name": "Grilled Chicken",
+                  "additional_price": 0.0,
+                  "additional_price_cents": 0
+                },
+                {
+                  "name": "Salmon",
+                  "additional_price": 0.0,
+                  "additional_price_cents": 0
+                },
+                {
+                  "name": "Spicy Shrimp",
+                  "additional_price": 0.0,
+                  "additional_price_cents": 0
+                },
+                {
+                  "name": "Organic Tofu",
+                  "additional_price": 0.0,
+                  "additional_price_cents": 0
+                },
+                {
+                  "name": "Spicy Crab",
+                  "additional_price": 0.0,
+                  "additional_price_cents": 0
+                },
+                {
+                  "name": "Spicy Salmon",
+                  "additional_price": 0.0,
+                  "additional_price_cents": 0
+                },
+                {
+                  "name": "Spicy Tuna",
+                  "additional_price": 0.0,
+                  "additional_price_cents": 0
+                },
+                {
+                  "name": "Tempura Shrimp",
+                  "additional_price": 0.0,
+                  "additional_price_cents": 0
+                }
+              ]
+            },
+            {
+              "name": "Toppings",
+              "required": false,
+              "min_selections": 0,
+              "max_selections": 4,
+              "options": [
+                {
+                  "name": "Edamame",
+                  "additional_price": 0.0,
+                  "additional_price_cents": 0
+                },
+                {
+                  "name": "Red Cabbage",
+                  "additional_price": 0.0,
+                  "additional_price_cents": 0
+                },
+                {
+                  "name": "Cucumber",
+                  "additional_price": 0.0,
+                  "additional_price_cents": 0
+                },
+                {
+                  "name": "Carrots",
+                  "additional_price": 0.0,
+                  "additional_price_cents": 0
+                },
+                {
+                  "name": "Mango",
+                  "additional_price": 0.0,
+                  "additional_price_cents": 0
+                },
+                {
+                  "name": "Pineapple",
+                  "additional_price": 0.0,
+                  "additional_price_cents": 0
+                },
+                {
+                  "name": "Seaweed Salad",
+                  "additional_price": 0.0,
+                  "additional_price_cents": 0
+                },
+                {
+                  "name": "Sweet Corn",
+                  "additional_price": 0.0,
+                  "additional_price_cents": 0
+                }
+              ]
+            },
+            {
+              "name": "Sauce",
+              "required": false,
+              "min_selections": 0,
+              "max_selections": 2,
+              "options": [
+                {
+                  "name": "Eel Sauce",
+                  "additional_price": 0.0,
+                  "additional_price_cents": 0
+                },
+                {
+                  "name": "Spicy Mayo",
+                  "additional_price": 0.0,
+                  "additional_price_cents": 0
+                },
+                {
+                  "name": "Poke Sauce",
+                  "additional_price": 0.0,
+                  "additional_price_cents": 0
+                },
+                {
+                  "name": "Sriracha",
+                  "additional_price": 0.0,
+                  "additional_price_cents": 0
+                },
+                {
+                  "name": "Thai Sweet Chili",
+                  "additional_price": 0.0,
+                  "additional_price_cents": 0
+                },
+                {
+                  "name": "Teriyaki",
+                  "additional_price": 0.0,
+                  "additional_price_cents": 0
+                },
+                {
+                  "name": "Yum Yum Sauce",
+                  "additional_price": 0.0,
+                  "additional_price_cents": 0
+                }
+              ]
+            },
+            {
+              "name": "Crunch",
+              "required": true,
+              "min_selections": 1,
+              "max_selections": 4,
+              "options": [
+                {
+                  "name": "Sesame Seeds",
+                  "additional_price": 0.0,
+                  "additional_price_cents": 0
+                },
+                {
+                  "name": "Wonton Crisps",
+                  "additional_price": 0.0,
+                  "additional_price_cents": 0
+                },
+                {
+                  "name": "Shredded Nori",
+                  "additional_price": 0.0,
+                  "additional_price_cents": 0
+                },
+                {
+                  "name": "Crispy Fried Onion",
+                  "additional_price": 0.0,
+                  "additional_price_cents": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "zen-sushi-poke-bowls-cyo-poke-bowl-2-proteins",
+          "name": "CYO Poke Bowl - 2 Proteins",
+          "categories": [
+            "Poke Bowls"
+          ],
+          "price": 13.99,
+          "price_cents": 1399,
+          "calories": null,
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "zen-sushi-poke-bowls-cyo-poke-bowl-3-proteins",
+          "name": "CYO Poke Bowl - 3 Proteins",
+          "categories": [
+            "Poke Bowls"
+          ],
+          "price": 14.99,
+          "price_cents": 1499,
+          "calories": null,
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "zen-sushi-milk-bubble-tea-classic-tea",
+          "name": "Classic Tea",
+          "categories": [
+            "Milk Bubble Tea"
+          ],
+          "price": 5.99,
+          "price_cents": 599,
+          "calories": {
+            "min": 247,
+            "max": 247
+          },
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "zen-sushi-milk-bubble-tea-vanilla-tea",
+          "name": "Vanilla Tea",
+          "categories": [
+            "Milk Bubble Tea"
+          ],
+          "price": 5.99,
+          "price_cents": 599,
+          "calories": null,
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "zen-sushi-milk-bubble-tea-brown-sugar-tea",
+          "name": "Brown Sugar Tea",
+          "categories": [
+            "Milk Bubble Tea"
+          ],
+          "price": 5.99,
+          "price_cents": 599,
+          "calories": {
+            "min": 274,
+            "max": 274
+          },
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "zen-sushi-milk-bubble-tea-matcha-tea",
+          "name": "Matcha Tea",
+          "categories": [
+            "Milk Bubble Tea"
+          ],
+          "price": 5.99,
+          "price_cents": 599,
+          "calories": {
+            "min": 211,
+            "max": 211
+          },
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "zen-sushi-milk-bubble-tea-thai-tea",
+          "name": "Thai Tea",
+          "categories": [
+            "Milk Bubble Tea"
+          ],
+          "price": 5.99,
+          "price_cents": 599,
+          "calories": {
+            "min": 197,
+            "max": 197
+          },
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "zen-sushi-milk-bubble-tea-taro-tea",
+          "name": "Taro Tea",
+          "categories": [
+            "Milk Bubble Tea"
+          ],
+          "price": 5.99,
+          "price_cents": 599,
+          "calories": {
+            "min": 216,
+            "max": 216
+          },
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "zen-sushi-milk-bubble-tea-coconut-tea",
+          "name": "Coconut Tea",
+          "categories": [
+            "Milk Bubble Tea"
+          ],
+          "price": 5.99,
+          "price_cents": 599,
+          "calories": null,
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "zen-sushi-milk-bubble-tea-strawberry-tea",
+          "name": "Strawberry Tea",
+          "categories": [
+            "Milk Bubble Tea"
+          ],
+          "price": 5.99,
+          "price_cents": 599,
+          "calories": {
+            "min": 216,
+            "max": 216
+          },
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "zen-sushi-milk-bubble-tea-mango-tea",
+          "name": "Mango Tea",
+          "categories": [
+            "Milk Bubble Tea"
+          ],
+          "price": 5.99,
+          "price_cents": 599,
+          "calories": {
+            "min": 220,
+            "max": 220
+          },
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "zen-sushi-milk-bubble-tea-banana-tea",
+          "name": "Banana Tea",
+          "categories": [
+            "Milk Bubble Tea"
+          ],
+          "price": 5.99,
+          "price_cents": 599,
+          "calories": null,
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "zen-sushi-milk-bubble-tea-honeydew-tea",
+          "name": "Honeydew Tea",
+          "categories": [
+            "Milk Bubble Tea"
+          ],
+          "price": 5.99,
+          "price_cents": 599,
+          "calories": null,
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "zen-sushi-milk-bubble-tea-chocolate-tea",
+          "name": "Chocolate Tea",
+          "categories": [
+            "Milk Bubble Tea"
+          ],
+          "price": 5.99,
+          "price_cents": 599,
+          "calories": null,
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "zen-sushi-sides-sauces-seaweed-salad",
+          "name": "Seaweed Salad",
+          "categories": [
+            "Sides & Sauces"
+          ],
+          "price": 5.99,
+          "price_cents": 599,
+          "calories": null,
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "zen-sushi-sides-sauces-yum-yum-sauce",
+          "name": "Yum Yum Sauce",
+          "categories": [
+            "Sides & Sauces"
+          ],
+          "price": 0.5,
+          "price_cents": 50,
+          "calories": null,
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "zen-sushi-sides-sauces-eel-sauce",
+          "name": "Eel Sauce",
+          "categories": [
+            "Sides & Sauces"
+          ],
+          "price": 0.5,
+          "price_cents": 50,
+          "calories": null,
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "zen-sushi-sides-sauces-spicy-mayo",
+          "name": "Spicy Mayo",
+          "categories": [
+            "Sides & Sauces"
+          ],
+          "price": 0.5,
+          "price_cents": 50,
+          "calories": null,
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "zen-sushi-sides-sauces-sweet-chili-sauce",
+          "name": "Sweet Chili Sauce",
+          "categories": [
+            "Sides & Sauces"
+          ],
+          "price": 0.5,
+          "price_cents": 50,
+          "calories": null,
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "zen-sushi-beverages-fountain-drinks",
+          "name": "Fountain Drinks",
+          "categories": [
+            "Beverages"
+          ],
+          "price": 2.69,
+          "price_cents": 269,
+          "calories": null,
+          "description": null,
+          "description_truncated": false
+        }
+      ],
+      "notes": [
+        "Prices are displayed menu prices, not checkout totals. Availability was not inspected.",
+        "Null calories, descriptions, or prices were not displayed or could not be read. Descriptions ending in an ellipsis were truncated on-screen.",
+        "IDs are locally generated for FlexShare, not Grubhub item IDs.",
+        "The CYO Poke Bowl - 1 Protein modifier groups were opened in the recording. Options with no displayed surcharge are encoded as zero additional price. No modifier groups were inspected for the other poke bowl sizes."
+      ]
+    },
+    {
+      "restaurant": {
+        "name": "502 Eats",
+        "address": "318 W Brandeis Ave",
+        "currency": "USD"
+      },
+      "source": {
+        "type": "screen_recording",
+        "filename": "ScreenRecording_12-19-2026 18-32-07_1.mp4",
+        "date": "2026-12-19"
+      },
+      "categories": [
+        "Entree",
+        "Tacos",
+        "Baskets",
+        "Quesadillas",
+        "Sides",
+        "Dessert",
+        "Beverage",
+        "EXTRA SAUCE/ TOPPINGS"
+      ],
+      "item_count": 29,
+      "items": [
+        {
+          "id": "502-eats-entree-hamburger-hamburgesa",
+          "name": "Hamburger/ hamburgesa",
+          "categories": [
+            "Entree"
+          ],
+          "price": 7.99,
+          "price_cents": 799,
+          "calories": null,
+          "description": "\"Fully dressed ¼ lb. Chargrilled hamburger with lettuce, tomato, onion, pickles, and our signature chipotle ranch sauce se…",
+          "description_truncated": true
+        },
+        {
+          "id": "502-eats-entree-black-bean-burger-hamburgesa-vegteales",
+          "name": "Black Bean Burger/ hamburgesa vegteales",
+          "categories": [
+            "Entree"
+          ],
+          "price": 8.99,
+          "price_cents": 899,
+          "calories": null,
+          "description": "\"Fully dressed ¼ lb. Chargrilled veggie burger with lettuce, tomato, onion, pickles, and our signature chipotle ranch sauce se…",
+          "description_truncated": true
+        },
+        {
+          "id": "502-eats-entree-3-chicken-tenders-tres-pollo-frito",
+          "name": "3 Chicken Tenders/ tres pollo frito",
+          "categories": [
+            "Entree"
+          ],
+          "price": 7.99,
+          "price_cents": 799,
+          "calories": null,
+          "description": "Chicken fingers with your choice of sauces",
+          "description_truncated": false
+        },
+        {
+          "id": "502-eats-tacos-burnin-bayou",
+          "name": "*Burnin' Bayou",
+          "categories": [
+            "Tacos"
+          ],
+          "price": 6.99,
+          "price_cents": 699,
+          "calories": null,
+          "description": "slathered in hot sauce, and topped with a drizzle of ranch and scallions.",
+          "description_truncated": false
+        },
+        {
+          "id": "502-eats-tacos-feathered-blt",
+          "name": "*Feathered BLT",
+          "categories": [
+            "Tacos"
+          ],
+          "price": 6.99,
+          "price_cents": 699,
+          "calories": null,
+          "description": "a bed of lettuce, a drizzle of garlic aioli, and topped with bacon bits and pico de gallo.",
+          "description_truncated": false
+        },
+        {
+          "id": "502-eats-tacos-bbq-smokehouse",
+          "name": "*BBQ Smokehouse",
+          "categories": [
+            "Tacos"
+          ],
+          "price": 6.99,
+          "price_cents": 699,
+          "calories": null,
+          "description": "slathered in BBQ sauce, and topped with jalapenos and fried onions.",
+          "description_truncated": false
+        },
+        {
+          "id": "502-eats-tacos-southern-charmer",
+          "name": "*Southern Charmer",
+          "categories": [
+            "Tacos"
+          ],
+          "price": 6.99,
+          "price_cents": 699,
+          "calories": null,
+          "description": "a bed of cheesy mac, a drizzle of chipotle ranch, and topped with scallions.",
+          "description_truncated": false
+        },
+        {
+          "id": "502-eats-tacos-the-classic",
+          "name": "*The Classic",
+          "categories": [
+            "Tacos"
+          ],
+          "price": 6.99,
+          "price_cents": 699,
+          "calories": null,
+          "description": "a bed of lettuce, a drizzle of chipotle ranch, and topped with pico de gallo.",
+          "description_truncated": false
+        },
+        {
+          "id": "502-eats-baskets-hamburger-hamburgesa",
+          "name": "Hamburger/ hamburgesa",
+          "categories": [
+            "Baskets"
+          ],
+          "price": 12.49,
+          "price_cents": 1249,
+          "calories": null,
+          "description": "\"Fully dressed ¼ lb. Chargrilled hamburger with lettuce, tomato, onion, pickles, and our signature chipotle ranch sauce se…",
+          "description_truncated": true
+        },
+        {
+          "id": "502-eats-baskets-3-chicken-tenders-tres-pollo-frito",
+          "name": "3 Chicken Tenders/ tres pollo frito",
+          "categories": [
+            "Baskets"
+          ],
+          "price": 11.99,
+          "price_cents": 1199,
+          "calories": null,
+          "description": "Chicken fingers with your choice of sauces",
+          "description_truncated": false
+        },
+        {
+          "id": "502-eats-baskets-2-taco-meal-deal",
+          "name": "2 Taco Meal Deal",
+          "categories": [
+            "Baskets"
+          ],
+          "price": 12.49,
+          "price_cents": 1249,
+          "calories": null,
+          "description": "Choose 2 tacos, a side, and a drink",
+          "description_truncated": false
+        },
+        {
+          "id": "502-eats-baskets-quesadilla-basket",
+          "name": "Quesadilla Basket",
+          "categories": [
+            "Baskets"
+          ],
+          "price": 9.99,
+          "price_cents": 999,
+          "calories": null,
+          "description": "Melted Shredded cheese inside seared flour tortillas with a choice of a side and beverage",
+          "description_truncated": false
+        },
+        {
+          "id": "502-eats-baskets-black-bean-burger-hamburgesa-vegteales",
+          "name": "Black Bean Burger/ hamburgesa vegteales",
+          "categories": [
+            "Baskets"
+          ],
+          "price": 13.49,
+          "price_cents": 1349,
+          "calories": null,
+          "description": "Fully dressed ¼ lb. Chargrilled Black Bean Burger with lettuce, tomato, onion, pickles, and our signature chipotle ranch sauce se…",
+          "description_truncated": true
+        },
+        {
+          "id": "502-eats-quesadillas-cheese-quesadilla",
+          "name": "Cheese Quesadilla",
+          "categories": [
+            "Quesadillas"
+          ],
+          "price": 6.99,
+          "price_cents": 699,
+          "calories": null,
+          "description": "Melted cheese inside a flour tortilla",
+          "description_truncated": false
+        },
+        {
+          "id": "502-eats-sides-queso-side",
+          "name": "Queso (Side)",
+          "categories": [
+            "Sides"
+          ],
+          "price": 2.69,
+          "price_cents": 269,
+          "calories": null,
+          "description": "4oz side of Queso",
+          "description_truncated": false
+        },
+        {
+          "id": "502-eats-sides-guacamole",
+          "name": "Guacamole",
+          "categories": [
+            "Sides"
+          ],
+          "price": 2.69,
+          "price_cents": 269,
+          "calories": null,
+          "description": "4 oz service of A combination of avocado, cilantro, onion, and tomato.",
+          "description_truncated": false
+        },
+        {
+          "id": "502-eats-sides-cilantro-lime-rice-charro-beans",
+          "name": "Cilantro Lime Rice & Charro Beans",
+          "categories": [
+            "Sides"
+          ],
+          "price": 2.69,
+          "price_cents": 269,
+          "calories": null,
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "502-eats-sides-french-fries",
+          "name": "French Fries",
+          "categories": [
+            "Sides"
+          ],
+          "price": 2.69,
+          "price_cents": 269,
+          "calories": null,
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "502-eats-sides-tortilla-chips",
+          "name": "Tortilla Chips",
+          "categories": [
+            "Sides"
+          ],
+          "price": 1.99,
+          "price_cents": 199,
+          "calories": null,
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "502-eats-sides-chips-salsa",
+          "name": "Chips & Salsa",
+          "categories": [
+            "Sides"
+          ],
+          "price": 2.69,
+          "price_cents": 269,
+          "calories": null,
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "502-eats-dessert-churro",
+          "name": "Churro",
+          "categories": [
+            "Dessert"
+          ],
+          "price": 3.5,
+          "price_cents": 350,
+          "calories": null,
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "502-eats-beverage-fountain-drink-bolsa",
+          "name": "Fountain drink/ bolsa",
+          "categories": [
+            "Beverage"
+          ],
+          "price": 2.69,
+          "price_cents": 269,
+          "calories": null,
+          "description": "20oz",
+          "description_truncated": false
+        },
+        {
+          "id": "502-eats-extra-sauce-toppings-pico-de-gallo",
+          "name": "Pico de Gallo",
+          "categories": [
+            "EXTRA SAUCE/ TOPPINGS"
+          ],
+          "price": 1.0,
+          "price_cents": 100,
+          "calories": null,
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "502-eats-extra-sauce-toppings-jalapenos",
+          "name": "Jalapenos",
+          "categories": [
+            "EXTRA SAUCE/ TOPPINGS"
+          ],
+          "price": 0.5,
+          "price_cents": 50,
+          "calories": null,
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "502-eats-extra-sauce-toppings-sweet-chili",
+          "name": "Sweet Chili",
+          "categories": [
+            "EXTRA SAUCE/ TOPPINGS"
+          ],
+          "price": 0.5,
+          "price_cents": 50,
+          "calories": null,
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "502-eats-extra-sauce-toppings-chipotle-ranch",
+          "name": "Chipotle Ranch",
+          "categories": [
+            "EXTRA SAUCE/ TOPPINGS"
+          ],
+          "price": 0.5,
+          "price_cents": 50,
+          "calories": null,
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "502-eats-extra-sauce-toppings-sour-cream",
+          "name": "Sour Cream",
+          "categories": [
+            "EXTRA SAUCE/ TOPPINGS"
+          ],
+          "price": 0.5,
+          "price_cents": 50,
+          "calories": null,
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "502-eats-extra-sauce-toppings-hot-sauce",
+          "name": "Hot Sauce",
+          "categories": [
+            "EXTRA SAUCE/ TOPPINGS"
+          ],
+          "price": 0.5,
+          "price_cents": 50,
+          "calories": null,
+          "description": null,
+          "description_truncated": false
+        },
+        {
+          "id": "502-eats-extra-sauce-toppings-garlic-aoili",
+          "name": "Garlic Aoili",
+          "categories": [
+            "EXTRA SAUCE/ TOPPINGS"
+          ],
+          "price": 0.5,
+          "price_cents": 50,
+          "calories": null,
+          "description": null,
+          "description_truncated": false
+        }
+      ],
+      "notes": [
+        "Prices are displayed menu prices, not checkout totals. Availability was not inspected.",
+        "Null calories, descriptions, or prices were not displayed or could not be read. Descriptions ending in an ellipsis were truncated on-screen.",
+        "IDs are locally generated for FlexShare, not Grubhub item IDs.",
+        "Entrees and baskets with the same displayed names are separate menu entries with distinct prices. Spelling and punctuation of menu names are retained."
+      ]
+    }
+  ],
+  "notes": [
+    "Combined from four screen recordings dated 2026-12-19. Each restaurant retains the menu item schema and source notes.",
+    "Only restaurants whose menus were displayed are included. Restaurants shown only in the restaurant list without menu items are not included.",
+    "Item counts exclude modifier options. Modifier groups are included only where opened and visible in a recording.",
+    "Prices are snapshots of displayed menu prices, not verified current prices or final checkout totals."
+  ]
+}

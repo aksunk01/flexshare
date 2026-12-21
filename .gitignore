@@ -22,6 +22,9 @@ frontend/test-results/
 frontend/blob-report/
 /frontend/.cache/
 
+# Grubhub PoC output (local investigation data, not for commit)
+/grubhub_poc_output/
+
 # Env / secrets
 .env
 .env.*

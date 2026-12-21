@@ -116,6 +116,36 @@ export default function TransactionDetailPage() {
               <CardContent>
                 <p className="font-medium text-foreground">{formatCents(txn.amount_cents)}</p>
                 <p className="text-xs">You are the {isBuyer ? "buyer" : "seller"}.</p>
+
+                {txn.request_items && txn.request_items.length > 0 && (
+                  <div className="mt-3 border-t border-border pt-3">
+                    <h3 className="mb-2 font-medium">Order summary</h3>
+                    <p className="mb-1 text-xs text-muted-foreground">
+                      Reference this while placing the actual order on Grubhub.
+                    </p>
+                    <div className="flex flex-col gap-2">
+                      {txn.request_items.map((item) => (
+                        <div key={item.id} className="text-sm">
+                          <div className="flex justify-between">
+                            <span>
+                              {item.quantity}x {item.item_name}
+                            </span>
+                            <span>{formatCents(item.line_total_cents)}</span>
+                          </div>
+                          {item.customizations.map((c, i) => (
+                            <p key={i} className="text-xs text-muted-foreground">
+                              + {c.option_name}
+                            </p>
+                          ))}
+                          {item.special_instructions && (
+                            <p className="text-xs text-muted-foreground">Note: {item.special_instructions}</p>
+                          )}
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                )}
+
                 {error && <p className="mt-2 text-sm text-destructive">{error}</p>}
                 <div className="mt-4 flex flex-wrap gap-2">
                   {isSeller && txn.status === "accepted" && (

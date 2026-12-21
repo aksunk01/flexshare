@@ -19,8 +19,9 @@ def _clean_db():
         cur.execute(
             "TRUNCATE reviews, notifications, transaction_messages, balance_history, "
             "balance_reservations, transactions, listings, requests, dining_balances, "
-            "email_verification_tokens, sessions, users RESTART IDENTITY CASCADE"
+            "email_verification_tokens, sessions, users, restaurants RESTART IDENTITY CASCADE"
         )
+        cur.execute("UPDATE menu_provider_state SET simulate_unavailable = false")
     yield
 
 

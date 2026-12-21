@@ -26,6 +26,24 @@ export type Listing = {
   created_at: string;
 };
 
+export type RequestItemCustomization = {
+  group_name: string;
+  option_name: string;
+  price_delta_cents: number;
+};
+
+export type RequestItem = {
+  id: string;
+  request_id: string;
+  menu_item_id: string | null;
+  item_name: string;
+  quantity: number;
+  base_price_cents: number;
+  special_instructions: string;
+  line_total_cents: number;
+  customizations: RequestItemCustomization[];
+};
+
 export type MealRequest = {
   id: string;
   requester_id: string;
@@ -36,6 +54,11 @@ export type MealRequest = {
   status: "open" | "accepted" | "fulfilled" | "cancelled" | "expired";
   created_at: string;
   expires_at: string | null;
+  restaurant_id: string | null;
+  restaurant_name: string | null;
+  estimated_total_cents: number | null;
+  pickup_time: string | null;
+  items?: RequestItem[];
 };
 
 export type Transaction = {
@@ -51,6 +74,7 @@ export type Transaction = {
   placed_at: string | null;
   completed_at: string | null;
   cancelled_at: string | null;
+  request_items?: RequestItem[];
 };
 
 export type TransactionMessage = {
@@ -68,6 +92,74 @@ export type Notification = {
   payload: Record<string, unknown>;
   read_at: string | null;
   created_at: string;
+};
+
+export type CustomizationOption = {
+  id: string;
+  name: string;
+  price_delta_cents: number;
+  is_available: boolean;
+};
+
+export type CustomizationGroup = {
+  id: string;
+  name: string;
+  is_required: boolean;
+  min_select: number;
+  max_select: number;
+  options: CustomizationOption[];
+};
+
+export type MenuItem = {
+  id: string;
+  category_id: string;
+  name: string;
+  description: string;
+  price_cents: number;
+  image_url: string | null;
+  is_available: boolean;
+  customization_groups: CustomizationGroup[];
+};
+
+export type MenuCategory = {
+  id: string;
+  name: string;
+  sort_order: number;
+  items: MenuItem[];
+};
+
+export type Restaurant = {
+  id: string;
+  name: string;
+  image_url: string | null;
+  location: string;
+  hours_text: string;
+  is_open: boolean | null;
+  payment_methods: string[];
+  source: "mock" | "grubhub";
+  is_stale: boolean;
+  last_synced_at: string;
+};
+
+export type Menu = {
+  restaurant: Restaurant;
+  categories: MenuCategory[];
+};
+
+export type CartSelectedOption = {
+  groupId: string;
+  optionId: string;
+  name: string;
+  priceDeltaCents: number;
+};
+
+export type CartLine = {
+  menuItemId: string;
+  name: string;
+  basePriceCents: number;
+  quantity: number;
+  selectedOptions: CartSelectedOption[];
+  specialInstructions: string;
 };
 
 export type DevAccount = {

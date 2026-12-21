@@ -6,7 +6,7 @@ from fastapi.middleware.cors import CORSMiddleware
 
 from .config import settings
 from .migrate import run_migrations
-from .routers import auth, balances, dev, listings, notifications, requests, reviews, transactions
+from .routers import auth, balances, dev, listings, notifications, requests, restaurants, reviews, transactions
 
 logging.basicConfig(level=logging.INFO)
 
@@ -42,4 +42,5 @@ app.include_router(requests.router)
 app.include_router(transactions.router)
 app.include_router(notifications.router)
 app.include_router(reviews.router)
+app.include_router(restaurants.router)
 app.include_router(dev.router)

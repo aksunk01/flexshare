@@ -71,7 +71,44 @@ export default function RequestDetailPage() {
                 </CardTitle>
               </CardHeader>
               <CardContent>
-                <p>{request.description}</p>
+                {request.restaurant_id ? (
+                  <div>
+                    <p className="text-sm text-muted-foreground">From {request.restaurant_name}</p>
+                    <div className="mt-2 flex flex-col gap-2">
+                      {request.items?.map((item) => (
+                        <div key={item.id} className="text-sm">
+                          <div className="flex justify-between">
+                            <span>
+                              {item.quantity}x {item.item_name}
+                            </span>
+                            <span>{formatCents(item.line_total_cents)}</span>
+                          </div>
+                          {item.customizations.map((c, i) => (
+                            <p key={i} className="text-xs text-muted-foreground">
+                              + {c.option_name}
+                            </p>
+                          ))}
+                          {item.special_instructions && (
+                            <p className="text-xs text-muted-foreground">Note: {item.special_instructions}</p>
+                          )}
+                        </div>
+                      ))}
+                    </div>
+                    {request.estimated_total_cents !== null && (
+                      <p className="mt-2 text-xs text-muted-foreground">
+                        Estimated meal cost: {formatCents(request.estimated_total_cents)}
+                      </p>
+                    )}
+                    {request.description && <p className="mt-2 text-sm">{request.description}</p>}
+                    {request.pickup_time && (
+                      <p className="mt-1 text-xs text-muted-foreground">
+                        Pickup: {new Date(request.pickup_time).toLocaleString()}
+                      </p>
+                    )}
+                  </div>
+                ) : (
+                  <p>{request.description}</p>
+                )}
                 <p className="mt-2 font-medium text-foreground">Up to {formatCents(request.max_price_cents)}</p>
                 {error && <p className="mt-2 text-sm text-destructive">{error}</p>}
                 {!isOwner && request.status === "open" && (

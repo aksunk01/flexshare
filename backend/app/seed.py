@@ -15,6 +15,7 @@ from uuid import UUID
 from .auth.hashing import hash_password
 from .config import settings
 from .db import get_cursor
+from .menu import catalog_data
 from .services import listings as listings_svc
 from .services import messages as messages_svc
 from .services import requests as requests_svc
@@ -76,6 +77,14 @@ def seed_accounts() -> dict[str, UUID]:
             _upsert_balance(cur, user_id, flex_cents, meal_swipes, cash_cents)
             ids[email] = user_id
     return ids
+
+
+def seed_menu_catalog() -> None:
+    """Idempotent upsert of the mock restaurant/menu catalog (see
+    app/menu/catalog_data.py), by external_id -- safe to rerun."""
+    with get_cursor() as cur:
+        for restaurant in catalog_data.CATALOG:
+            catalog_data.upsert_restaurant(cur, restaurant)
 
 
 def _marketplace_already_seeded() -> bool:
@@ -161,6 +170,7 @@ def run() -> None:
     if settings.is_production:
         raise RuntimeError("Refusing to seed a production environment")
     ids = seed_accounts()
+    seed_menu_catalog()
     seed_marketplace(ids)
     logger.info("seed complete: %d accounts", len(ids))
 
@@ -172,7 +182,7 @@ def reset_and_seed() -> None:
         cur.execute(
             "TRUNCATE reviews, notifications, transaction_messages, balance_history, "
             "balance_reservations, transactions, listings, requests, dining_balances, "
-            "email_verification_tokens, sessions, users RESTART IDENTITY CASCADE"
+            "email_verification_tokens, sessions, users, restaurants RESTART IDENTITY CASCADE"
         )
     run()
 

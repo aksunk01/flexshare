@@ -22,6 +22,7 @@ from psycopg import Cursor
 from ..db import get_cursor
 from . import balances as bal
 from . import listings as listings_svc
+from . import ordering as ordering_svc
 from . import requests as requests_svc
 from .notifications import notify
 
@@ -42,6 +43,8 @@ def get_transaction(transaction_id: UUID, acting_user_id: UUID) -> dict:
         raise HTTPException(status_code=404, detail="Transaction not found")
     if acting_user_id not in (txn["buyer_id"], txn["seller_id"]):
         raise HTTPException(status_code=403, detail="Not a party to this transaction")
+    if txn["request_id"] is not None:
+        txn["request_items"] = ordering_svc.get_request_items(txn["request_id"])
     return txn
 
 

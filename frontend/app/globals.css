@@ -2,6 +2,30 @@
 @tailwind components;
 @tailwind utilities;
 
+:root {
+  --border: 214 32% 85%;
+  --background: 0 0% 100%;
+  --foreground: 222 47% 11%;
+  --muted: 210 40% 96%;
+  --muted-foreground: 215 16% 47%;
+  --primary: 222 47% 11%;
+  --primary-foreground: 0 0% 100%;
+  --destructive: 0 72% 51%;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --border: 217 33% 24%;
+    --background: 222 47% 9%;
+    --foreground: 210 40% 98%;
+    --muted: 217 33% 17%;
+    --muted-foreground: 215 20% 65%;
+    --primary: 210 40% 98%;
+    --primary-foreground: 222 47% 11%;
+    --destructive: 0 63% 50%;
+  }
+}
+
 body {
   @apply bg-background text-foreground;
 }

@@ -101,6 +101,20 @@ def update_balance(user_id: UUID, body: BalanceAdminUpdate, admin: dict = Depend
     return row
 
 
+class MenuProviderStateUpdate(BaseModel):
+    simulate_unavailable: bool
+
+
+@router.post("/menu-provider")
+def update_menu_provider_state(body: MenuProviderStateUpdate):
+    with get_cursor() as cur:
+        cur.execute(
+            "UPDATE menu_provider_state SET simulate_unavailable = %s RETURNING *",
+            (body.simulate_unavailable,),
+        )
+        return cur.fetchone()
+
+
 class ResetRequest(BaseModel):
     confirm: str
 

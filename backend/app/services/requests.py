@@ -3,6 +3,7 @@ from uuid import UUID
 from fastapi import HTTPException
 
 from ..db import get_cursor
+from . import ordering as ordering_svc
 
 
 def create_request(requester_id: UUID, title: str, description: str, max_price_cents: int) -> dict:
@@ -36,6 +37,8 @@ def get_request(request_id: UUID) -> dict:
         row = cur.fetchone()
     if row is None:
         raise HTTPException(status_code=404, detail="Request not found")
+    if row["restaurant_id"] is not None:
+        row["items"] = ordering_svc.get_request_items(request_id)
     return row
 
 
